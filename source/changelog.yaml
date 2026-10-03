@@ -1,4 +1,4 @@
-ChangeLog: eMixedNiteMC
+ChangeLog: eMixedNiteNG
 Version: 4.0
 - Fixed some performance issue
     - Should be smoother when selecting another game
@@ -35,7 +35,7 @@ Version: 3.90
     - Added a preset to enable/disable rounded corner for Windows 11 (Asked by lionnesquaer)
     - Added a preset to change the Playnite logo of the theme
     - There is 5 Playnite logo you can choose from
-    - eMixedNiteMC logo is enabled by default 
+    - eMixedNiteNG logo is enabled by default 
     - To re-enable the default Playnite logo, go in the plugin settings of Theme Options
 - Re-added both detail view value horizontal alignement options
     - Removed Global Text banner vertical and Horizontal alignment options from ThemeModifier file
@@ -135,7 +135,7 @@ Version: 3.61
 Version: 3.5
     - API updated to 2.4.0
     - Localized files from the language pack are now included in the theme
-        - eMixedNiteMC Language Pack is no longuer needed and can be uninstalled safely
+        - eMixedNiteNG Language Pack is no longuer needed and can be uninstalled safely
         - Updated localization
     - Added random game selector button in top panel
     - Fixed bug when various options are not showing in a menu
@@ -245,7 +245,7 @@ Version: 2.75
     - Fixed Banner/Cover no fitting in GridList when set too small
     - Centering of some elements
     - Added localization string to every Tooltip and Title
-        - The extension "eMixedNiteMC Language Pack" is now needed to run this theme correctly
+        - The extension "eMixedNiteNG Language Pack" is now needed to run this theme correctly
         - Almost every tooltip will not work and some title too if you dont install it
     - Added completion status translation system from eMixedNite(Thanks to eminaguil!)
         - Use the same values you have in your Library Manager(CTRL+W)

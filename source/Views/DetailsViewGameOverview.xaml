@@ -1,4 +1,4 @@
-﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
                     xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
@@ -385,6 +385,22 @@
 																</MultiDataTrigger.Conditions>
 																<Setter Property="Control.Visibility" Value="Collapsed"/>
 															</MultiDataTrigger>
+														</Style.Triggers>
+													</Style>
+												</CheckBox.Style>
+											</CheckBox>
+											<CheckBox ToolTip="{DynamicResource LOCGameViewPACompactToggle}" Name="PACompactCheck" Tag=""
+												IsChecked="{DynamicResource DetailPAToggleCompact}" >
+												<CheckBox.Style>
+													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
+														<Setter Property="Control.Visibility" Value="Visible"/>
+														<Style.Triggers>
+															<DataTrigger Binding="{PluginStatus Plugin=PlayniteAchievements_e6aad2c9-6e06-4d8d-ac55-ac3b252b5f7b, Status=Installed}" Value="False">
+																<Setter Property="Control.Visibility" Value="Collapsed"/>
+															</DataTrigger>
+															<DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="False">
+																<Setter Property="Control.Visibility" Value="Collapsed"/>
+															</DataTrigger>
 														</Style.Triggers>
 													</Style>
 												</CheckBox.Style>
@@ -1071,6 +1087,24 @@
 															<ContentControl x:Name="SuccessStory_PluginButton" FontSize="19"
 															Padding="0" Width="40" Height="40" Margin="0,0,0,0" Cursor="Hand"
 															ToolTip="{DynamicResource LOCSuccessStoryViewGame}" />
+														</Grid>
+														<Grid Width="Auto" Height="Auto" Margin="0,0,10,5">
+															<Grid.Style>
+																<Style TargetType="{x:Type Grid}">
+																	<Setter Property="Visibility" Value="Visible" />
+																	<Style.Triggers>
+																		<DataTrigger Binding="{PluginStatus Plugin=PlayniteAchievements_e6aad2c9-6e06-4d8d-ac55-ac3b252b5f7b, Status=Installed}" Value="False">
+																			<Setter Property="Visibility" Value="Collapsed" />
+																		</DataTrigger>
+																		<DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="False">
+																			<Setter Property="Visibility" Value="Collapsed" />
+																		</DataTrigger>
+																	</Style.Triggers>
+																</Style>
+															</Grid.Style>
+															<ContentControl x:Name="PlayniteAchievements_PluginButton" FontSize="19"
+															Padding="0" Width="40" Height="40" Margin="0,0,0,0" Cursor="Hand"
+															ToolTip="{DynamicResource LOCGameViewPAButtonTooltip}" />
 														</Grid>
 														<Grid Width="Auto" Height="Auto" Margin="0,0,10,5">
 															<Grid.Style>
@@ -1841,6 +1875,53 @@
 														</Grid>
 														<ContentControl Grid.Column="1" x:Name="SuccessStory_PluginCompactList" Margin="0,5,0,0" MinHeight="70" MaxHeight="70" />													
 													</Grid>
+													<CheckBox Name="DetailHidePAOnExpanderCheck" IsChecked="{DynamicResource DetailHidePAOnExpander}" Visibility="Collapsed" />
+													<Grid>
+														<Grid.Style>
+															<Style TargetType="{x:Type Grid}">
+																<Setter Property="Visibility" Value="Visible" />
+																<Style.Triggers>
+																	<DataTrigger Binding="{PluginStatus Plugin=PlayniteAchievements_e6aad2c9-6e06-4d8d-ac55-ac3b252b5f7b, Status=Installed}" Value="False">
+																		<Setter Property="Visibility" Value="Collapsed" />
+																	</DataTrigger>
+																	<DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="False">
+																		<Setter Property="Visibility" Value="Collapsed" />
+																	</DataTrigger>
+																	<DataTrigger Binding="{Binding ElementName=PACompactCheck, Path=IsChecked}" Value="True">
+																		<Setter Property="Visibility" Value="Collapsed" />
+																	</DataTrigger>
+																	<MultiDataTrigger>
+																		<MultiDataTrigger.Conditions>
+																			<Condition Binding="{Binding ElementName=GdExpanderCheck, Path=IsChecked}" Value="True"/>
+																			<Condition Binding="{Binding ElementName=DetailHidePAOnExpanderCheck, Path=IsChecked}" Value="True"/>
+																		</MultiDataTrigger.Conditions>
+																		<Setter Property="Visibility" Value="Collapsed" />
+																	</MultiDataTrigger>
+																</Style.Triggers>
+															</Style>
+														</Grid.Style>
+														<ContentControl x:Name="PlayniteAchievements_PluginCompactUnlocked" Margin="4,0,0,0" />
+														<ContentControl x:Name="PlayniteAchievements_PluginCompactLocked" Margin="4,0,0,0" />
+													</Grid>
+													<Grid>
+														<Grid.Style>
+															<Style TargetType="{x:Type Grid}">
+																<Setter Property="Visibility" Value="Collapsed" />
+																<Style.Triggers>
+																	<DataTrigger Binding="{PluginStatus Plugin=PlayniteAchievements_e6aad2c9-6e06-4d8d-ac55-ac3b252b5f7b, Status=Installed}" Value="False">
+																		<Setter Property="Visibility" Value="Collapsed" />
+																	</DataTrigger>
+																	<DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="False">
+																		<Setter Property="Visibility" Value="Collapsed" />
+																	</DataTrigger>
+																	<DataTrigger Binding="{Binding ElementName=PACompactCheck, Path=IsChecked}" Value="True">
+																		<Setter Property="Visibility" Value="Visible" />
+																	</DataTrigger>
+																</Style.Triggers>
+															</Style>
+														</Grid.Style>
+														<ContentControl x:Name="PlayniteAchievements_PluginCompactList" Margin="4,0,0,0" />
+													</Grid>
 													<CheckBox Name="DLinkVisibilityIfSLinksOnCheck" IsChecked="{DynamicResource DLinkVisibilityIfSLinksOn}" Visibility="Collapsed" />
 													<Grid Width="{Binding ElementName=Container,Path=ActualWidth}" Margin="4,12,-4,0">
 														<Grid.Style>
@@ -2017,6 +2098,9 @@
 															<DataTrigger Binding="{Binding ElementName=NewsViewerHeader, Path=Visibility}" Value="Visible">
 																<Setter Property="Visibility" Value="Visible" />
 															</DataTrigger>
+															<DataTrigger Binding="{Binding ElementName=PlayniteAchievementsHeader, Path=Visibility}" Value="Visible">
+																<Setter Property="Visibility" Value="Visible" />
+															</DataTrigger>
 														</Style.Triggers>
 													</Style>
 												</Expander.Style>													
@@ -2062,6 +2146,35 @@
 																Typography.Capitals="AllSmallCaps" FontSize="{DynamicResource FontSize}"/>
 															<Label Content="{PluginSettings Plugin=SuccessStory, Path=Total}" Foreground="{DynamicResource TextBrushDark}"
 																Typography.Capitals="AllSmallCaps" FontSize="{DynamicResource FontSize}"  VerticalAlignment="Center"/>
+														</StackPanel>
+														<StackPanel Name="PlayniteAchievementsHeader" Orientation="Horizontal" Margin="8,0,4,0">
+															<StackPanel.Style>
+																<Style TargetType="StackPanel">
+																	<Setter Property="Visibility" Value="Collapsed" />
+																	<Style.Triggers>
+																		<MultiDataTrigger>
+																			<MultiDataTrigger.Conditions>
+																				<Condition Binding="{PluginStatus Plugin=PlayniteAchievements_e6aad2c9-6e06-4d8d-ac55-ac3b252b5f7b, Status=Installed}" Value="True"/>
+																				<Condition Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="True"/>
+																			</MultiDataTrigger.Conditions>
+																			<Setter Property="Visibility" Value="Visible" />
+																		</MultiDataTrigger>
+																	</Style.Triggers>
+																</Style>
+															</StackPanel.Style>
+															<Label Content="&#xef07;" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" Margin="0,0,4,0" />
+															<TextBlock Text="{DynamicResource LOCGameViewPAExpanderHeader}" Foreground="{DynamicResource TextBrushAlt}" />
+															<Label Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0">
+																<Label.Content>
+																	<Binding Path="UnlockedCount" Source="{PluginSettings Plugin=PlayniteAchievements, SettingsRoot=Settings}" />
+																</Label.Content>
+															</Label>
+															<TextBlock Text="/" Foreground="{DynamicResource TextBrushAlt}" />
+															<Label Foreground="{DynamicResource TextBrushAlt}">
+																<Label.Content>
+																	<Binding Path="AchievementCount" Source="{PluginSettings Plugin=PlayniteAchievements, SettingsRoot=Settings}" />
+																</Label.Content>
+															</Label>
 														</StackPanel>
 														<StackPanel Orientation="Horizontal" Margin="0,0,12,0" Name="GameActivityHeader">
 															<StackPanel.Style>
@@ -2208,18 +2321,21 @@
 																		<Style TargetType="{x:Type TabControl}" BasedOn="{StaticResource {x:Type TabControl}}">
 																			<Style.Triggers>
 																				<DataTrigger Binding="{PluginSettings Plugin=NewsViewer, Path=ReviewsAvailable, FallbackValue=False}" Value="True">
-																					<Setter Property="SelectedIndex" Value="9"/>
+																					<Setter Property="SelectedIndex" Value="10"/>
 																				</DataTrigger>
 																				<DataTrigger Binding="{PluginStatus Plugin=Review_Viewer_ca24e37a-76d9-49bf-89ab-d3cba4a54bd1, Status=Installed}" Value="True">
-																					<Setter Property="SelectedIndex" Value="8"/>
+																					<Setter Property="SelectedIndex" Value="9"/>
 																				</DataTrigger>
 																				<DataTrigger Binding="{PluginSettings Plugin=HowLongToBeat, Path=HasData}" Value="True">
-																					<Setter Property="SelectedIndex" Value="7"/>
+																					<Setter Property="SelectedIndex" Value="8"/>
 																				</DataTrigger>
 																				<DataTrigger Binding="{PluginSettings Plugin=ScreenshotsVisualizer, Path=HasData}" Value="True">
-																					<Setter Property="SelectedIndex" Value="5"/>
+																					<Setter Property="SelectedIndex" Value="6"/>
 																				</DataTrigger>
 																				<DataTrigger Binding="{PluginSettings Plugin=GameActivity, Path=HasData}" Value="True">
+																					<Setter Property="SelectedIndex" Value="4"/>
+																				</DataTrigger>
+																				<DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="True">
 																					<Setter Property="SelectedIndex" Value="3"/>
 																				</DataTrigger>
 																				<DataTrigger Binding="{PluginSettings Plugin=SuccessStory, Path=HasData}" Value="True">
@@ -2302,6 +2418,28 @@
 																			</Style>
 																		</TabItem.Style>
 																		<ContentControl x:Name="SuccessStory_PluginUserStats" Margin="8,16,8,8" MinHeight="115" MaxHeight="500"/>
+																	</TabItem>
+																	<TabItem>
+																		<TabItem.Header>
+																			<StackPanel Orientation="Horizontal">
+																				<Label Content="&#xef07;" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<TextBlock Text="{DynamicResource LOCGameViewPAExpanderItemTitle}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
+																			</StackPanel>
+																		</TabItem.Header>
+																		<TabItem.Style>
+																			<Style TargetType="{x:Type TabItem}" BasedOn="{StaticResource {x:Type TabItem}}">
+																				<Setter Property="Visibility" Value="Visible" />
+																				<Style.Triggers>
+																					<DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasAchievements}" Value="False">
+																						<Setter Property="Visibility" Value="Collapsed" />
+																					</DataTrigger>
+																					<DataTrigger Binding="{PluginStatus Plugin=PlayniteAchievements_e6aad2c9-6e06-4d8d-ac55-ac3b252b5f7b, Status=Installed}" Value="False">
+																						<Setter Property="Visibility" Value="Collapsed" />
+																					</DataTrigger>
+																				</Style.Triggers>
+																			</Style>
+																		</TabItem.Style>
+																		<ContentControl x:Name="PlayniteAchievements_PluginList" Margin="8,16,8,8" MinHeight="115" MaxHeight="500" />
 																	</TabItem>
 																	<TabItem>
 																		<TabItem.Header>
@@ -2598,6 +2736,19 @@
 																		</Style>
 																	</Grid.Style>
 																	<ContentControl x:Name="SuccessStory_PluginProgressBar" Margin="12,12,12,8" Height="30" />
+																</Grid>
+																<Grid>
+																	<Grid.Style>
+																		<Style TargetType="Grid">
+																			<Setter Property="Control.Visibility" Value="Collapsed"/>
+																			<Style.Triggers>
+																				<DataTrigger Binding="{Binding ElementName=ExpanderTabControl, Path=SelectedIndex}" Value="3">
+																					<Setter Property="Control.Visibility" Value="Visible"/>
+																				</DataTrigger>
+																			</Style.Triggers>
+																		</Style>
+																	</Grid.Style>
+																	<ContentControl x:Name="PlayniteAchievements_PluginProgressBar" Margin="12,12,12,8" Height="30" />
 																</Grid>
 															</StackPanel>
 														</Grid>

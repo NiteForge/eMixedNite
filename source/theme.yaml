@@ -1,12 +1,14 @@
 ThemeApiVersion: 2.8.0
-Id: eMixedNiteMC_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8
-Name: eMixedNiteMC
+Id: eMixedNiteNG_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8
+Name: eMixedNiteNG
 Author: eminaguil & MCC321
 Version: 4.0
 Links:
-  - Name: Github
-    Url: https://github.com/MCC321-QC/eMixedNiteMC
+  - Name: Ko-fi
+    Url: https://ko-fi.com/goover
+- Name: Github
+    Url: https://github.com/MCC321-QC/eMixedNiteNG
   - Name: Wiki
-    Url: https://github.com/MCC321-QC/eMixedNiteMC/wiki
+    Url: https://github.com/MCC321-QC/eMixedNiteNG/wiki
   - Name: Translate
-    Url: https://crowdin.com/project/emixednitemc
+    Url: https://crowdin.com/project/emixediteng

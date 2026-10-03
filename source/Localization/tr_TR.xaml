@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:sys="clr-namespace:System;assembly=mscorlib">
 
     <!-- General GameView -->
@@ -16,7 +16,11 @@
 	<sys:String x:Key="LOCGameViewFeaturesPosition">Özellikler Paneli Konumunu Değiştir</sys:String>
 	<sys:String x:Key="LOCGameViewHLTBVisibility">HLTB Simgeleri/Etiketleri Görünürlüğü</sys:String>
 	<sys:String x:Key="LOCGameViewSuccessStoryLists">Toggle Achievements Default/Compact</sys:String>
-	<sys:String x:Key="LOCGameViewTopPartVisibility">Üst Kısım Görünürlüğünü Değiştir</sys:String>
+
+    <sys:String x:Key="LOCGameViewPACompactToggle">Toggle PlayniteAchievements Compact List</sys:String>
+    <sys:String x:Key="LOCGameViewPAButtonTooltip">PlayniteAchievements: View Game Achievements</sys:String>
+    <sys:String x:Key="LOCGameViewPAExpanderHeader">Achievements</sys:String>
+    <sys:String x:Key="LOCGameViewPAExpanderItemTitle">All Achievements (PA)</sys:String>	<sys:String x:Key="LOCGameViewTopPartVisibility">Üst Kısım Görünürlüğünü Değiştir</sys:String>
 	<sys:String x:Key="LOCGameViewPlayTrailerButton">Tanıtım Filmini Oynat/Durdur</sys:String>
 	<sys:String x:Key="LOCGameViewLastPlayedNotPlayed">Oynanmadı</sys:String>
 	<sys:String x:Key="LOCGameViewProgression">Tamamlanma Seviyesi</sys:String>

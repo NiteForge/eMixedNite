@@ -1,14 +1,14 @@
-AddonId: eMixedNiteMC_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8
+AddonId: eMixedNiteNG_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8
 Packages:
   - Version: 4.0
     RequiredApiVersion: 2.8.0
     ReleaseDate: 2025-06-16
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v4.0/eMixedNiteMC_4_0.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v4.0/eMixedNiteNG_4_0.pthm
     Changelog:
       - Fixed some performance issue
       - Should be smoother when selecting another game
       - Added a section with a tutorial on how to reduce lag and optimize your library in the wiki called Reduce Lag
-      - Be sure to check the new section in the wiki as there is some important new information reguarding performance when using eMixedNiteMC
+      - Be sure to check the new section in the wiki as there is some important new information reguarding performance when using eMixedNiteNG
       - Global performance seems better too
       - Fixed Background Changer animated background not working (Asked by sovalyeler)
       - Added support for the plugin GOG Second Class Game Watcher by darklinkpower (Asked by Andei)
@@ -23,7 +23,7 @@ Packages:
   - Version: 3.96
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-11-17
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.96/eMixedNiteMC_3_96.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.96/eMixedNiteNG_3_96.pthm
     Changelog:
       - Updated localization
       - French updated by Florian
@@ -32,7 +32,7 @@ Packages:
   - Version: 3.95
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-11-17
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.95/eMixedNiteMC_3_95.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.95/eMixedNiteNG_3_95.pthm
     Changelog:
       - Added support for plugin Web Explorer from darklinkpower
       - You can only edit the height of the panel manually in the constant file for now
@@ -41,7 +41,7 @@ Packages:
   - Version: 3.91
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-11-12
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.91/eMixedNiteMC_3_91.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.91/eMixedNiteNG_3_91.pthm
     Changelog:
       - Change constant file default values for 2K display
       - Added setting for every plugins supported and playnite for 2K display in the wiki
@@ -52,7 +52,7 @@ Packages:
   - Version: 3.90
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-10-28
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.90/eMixedNiteMC_3_90.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.90/eMixedNiteNG_3_90.pthm
     Changelog:
       - Fixed details panel when option for 1 column is enabled (Asked by xCeeTee)
       - All the items will now be visible
@@ -61,7 +61,7 @@ Packages:
       - Added a preset to enable/disable rounded corner for Windows 11 (Asked by lionnesquaer)
       - Added a preset to change the Playnite logo of the theme
       - There is 5 Playnite logos you can choose from
-      - eMixedNiteMC logo is enabled by default 
+      - eMixedNiteNG logo is enabled by default 
       - To re-enable the default Playnite logo, go in the plugin settings of Theme Options
       - Re-added both details view value horizontal alignement options
       - Removed global text banner vertical and horizontal alignment options from ThemeModifier file
@@ -72,7 +72,7 @@ Packages:
   - Version: 3.85
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-10-27
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.85/eMixedNiteMC_3_85.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.85/eMixedNiteNG_3_85.pthm
     Changelog:
       - Reworked details panel in game view of both grid view and details View
       - Added icons for each category (Asked by misspent)
@@ -114,7 +114,7 @@ Packages:
   - Version: 3.75
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-10-20
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.75/eMixedNiteMC_3_75.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.75/eMixedNiteNG_3_75.pthm
     Changelog:
       - Added support for plugin Playnite Sound Mod from ashpynov, cnapolit and Joyrider3774 (Asked by Mellified)
       - Can show name of currently played song and a control to Play/Pause music
@@ -145,7 +145,7 @@ Packages:
   - Version: 3.61
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-10-14
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.61/eMixedNiteMC_3_61.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.61/eMixedNiteNG_3_61.pthm
     Changelog:
       - API updated to 2.6.0
       - Localization files upate
@@ -177,11 +177,11 @@ Packages:
   - Version: 3.5
     RequiredApiVersion: 2.4.0
     ReleaseDate: 2023-01-08
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.5/eMixedNiteMC_3_5.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.5/eMixedNiteNG_3_5.pthm
     Changelog:
       - API updated to 2.4.0
       - Localized files from the language pack are now included in the theme
-      - eMixedNiteMC Language Pack is no longuer needed and can be uninstalled safely
+      - eMixedNiteNG Language Pack is no longuer needed and can be uninstalled safely
       - Updated localization
       - Added random game selector button in top panel
       - Fixed bug when various options are not showing in a menu
@@ -201,7 +201,7 @@ Packages:
   - Version: 3.1
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-06-10
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.1/eMixedNiteMC_3_1.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.1/eMixedNiteNG_3_1.pthm
     Changelog:
       - Added setting to force-on visibility of HLTB button when game as no data and plugin is installed (Asked by Jordyn11)
       - Added margin around platform icon
@@ -214,7 +214,7 @@ Packages:
   - Version: 3.0
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-06-08
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v3.0/eMixedNiteMC_3_0.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v3.0/eMixedNiteNG_3_0.pthm
     Changelog:
       - Game banners system as been reworked
       - Platform banners are now included in the theme (Asked by daephx)
@@ -269,7 +269,7 @@ Packages:
   - Version: 2.85
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-05-30
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v2.85/eMixedNiteMC_2_85.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v2.85/eMixedNiteNG_2_85.pthm
     Changelog:
       - Added support for cover function in BackgroundChanger
       - Trigger Last Played value to show "Not Played" instead of "Never Not Played"
@@ -283,14 +283,14 @@ Packages:
   - Version: 2.81
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-05-15
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v2.81/eMixedNiteMC_2_81.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v2.81/eMixedNiteNG_2_81.pthm
     Changelog:
       - Fixed horizontal alignement settings for details panel in both Detail/Grid views (Asked by xCeeTee)
       - Both horizontal alignement settings in constant menu of ThemeModifier now work as it should
   - Version: 2.80
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-05-15
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v2.80/eMixedNiteMC_2_80.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v2.80/eMixedNiteNG_2_80.pthm
     Changelog:
       - Added game play count in game wiew (Asked by BanCrash)
       - Added constants for both details/grid views
@@ -303,7 +303,7 @@ Packages:
   - Version: 2.77
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-05-09
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v2.77/eMixedNiteMC_2_77.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v2.77/eMixedNiteNG_2_77.pthm
     Changelog:
       - Fixed HLTB and SuccessStory Labels being shown when said plugins is not installed (Asked by kick12134)
       - Features Panel now fully support LibraryManagment plugin
@@ -315,9 +315,9 @@ Packages:
   - Version: 2.75
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-04-17
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v2.75/eMixedNiteMC_2_75.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v2.75/eMixedNiteNG_2_75.pthm
     Changelog:
-      - The extension eMixedNiteMC Language Pack is now needed to run this theme correctly
+      - The extension eMixedNiteNG Language Pack is now needed to run this theme correctly
       - Almost every tooltip will not work and some title too if you dont install it
       - Fix Banner/Cover no fitting in GridList when set too small
       - Centering of some elements
@@ -328,7 +328,7 @@ Packages:
   - Version: 2.50
     RequiredApiVersion: 2.1.0
     ReleaseDate: 2022-01-05
-    PackageUrl: https://github.com/MCC321-QC/eMixedNiteMC/releases/download/v2.50/eMixedNiteMC_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8_2_50.pthm
+    PackageUrl: https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v2.50/eMixedNiteNG_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8_2_50.pthm
     Changelog:
       - Fixed platform and banner icon alignement in vertical banners
       - Removed Vertcial and Horizontal alignement constant for icon in banners

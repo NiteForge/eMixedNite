@@ -3,8 +3,8 @@ Presets:
         Name: Change the Playnite logo (need restart)                                     
         Presets:
             Default:
-                Name: eMixedNiteMC logo
-                Preview: Presets\PlayniteLogo\eMixedNiteMCLogo\Screenshot_eMixedNiteMCLogo.png
+                Name: eMixedNiteNG logo
+                Preview: Presets\PlayniteLogo\eMixedNiteNGLogo\Screenshot_eMixedNiteNGLogo.png
             Default_Logo:
                 Name: Default logo
                 Preview: Presets\PlayniteLogo\DefaultLogo\Screenshot_DefaultLogo.png
@@ -29,12 +29,12 @@ Presets:
                 Files:
                     - Presets\PlayniteLogo\DarkLogo\Views\Sidebar.xaml
                     - Presets\PlayniteLogo\DarkLogo\Views\TopPanel.xaml
-            eMixedNiteMC_Logo:
-                Name: eMixedNiteMC logo
-                Preview: Presets\PlayniteLogo\eMixedNiteMCLogo\Screenshot_eMixedNiteMCLogo.png
+            eMixedNiteNG_Logo:
+                Name: eMixedNiteNG logo
+                Preview: Presets\PlayniteLogo\eMixedNiteNGLogo\Screenshot_eMixedNiteNGLogo.png
                 Files:
-                    - Presets\PlayniteLogo\eMixedNiteMCLogo\Views\Sidebar.xaml
-                    - Presets\PlayniteLogo\eMixedNiteMCLogo\Views\TopPanel.xaml
+                    - Presets\PlayniteLogo\eMixedNiteNGLogo\Views\Sidebar.xaml
+                    - Presets\PlayniteLogo\eMixedNiteNGLogo\Views\TopPanel.xaml
     Rouded_Corner_Windows_11:
         Name: Rounded corner for Windows 11 (need restart)                  
         Presets:

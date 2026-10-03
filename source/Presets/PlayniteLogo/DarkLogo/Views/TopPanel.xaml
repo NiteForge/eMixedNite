@@ -233,7 +233,7 @@
                         </Border>                                                    
                         <ControlTemplate.Triggers>
                             <Trigger Property="Tag" Value="{StaticResource False}">
-                                <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+                                <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
 								<Setter Property="ToolTip" Value="{DynamicResource LOCFilterActiveLabel}" />
                                 <Setter Property="Content" Value="" TargetName="TextFilter"  />
                                 <Setter Property="Foreground" Value="{DynamicResource TextBrush}" TargetName="TextFilter"  />

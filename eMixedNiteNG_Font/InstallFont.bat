@@ -24,7 +24,7 @@ if '%errorlevel%' NEQ '0' (
     pushd "%CD%"
     CD /D "%~dp0"
 :--------------------------------------
-echo Installation of eMixedNiteMC Font ...
+echo Installation of eMixedNiteNG Font ...
 echo.
 echo.
 echo Click install in the newest open window and close it.
@@ -33,7 +33,7 @@ echo.
 echo Waiting for user...
 Lato-Edited-Uppercase.ttf
 echo.
-echo Adding eMixedNiteMC Font to the regedit...
+echo Adding eMixedNiteNG Font to the regedit...
 TIMEOUT /T 3 /NOBREAK >nul
 reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts" /v "Lato-Edited-Uppercase (TrueType)" /t REG_SZ /d Lato-Edited-Uppercase.ttf /f
 echo.
