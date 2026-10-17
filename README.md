@@ -1,5 +1,5 @@
 _eMixedNiteNG_ is a theme for [Playnite](https://playnite.link/) based on [eminaguil's](https://github.com/eminaguil) [eMixedNite](https://github.com/eminaguil/eMixedNite)
-# eMixedNiteNG [![Release](https://img.shields.io/github/v/release/MCC321-QC/eMixedNiteNG?display_name=release&include_prereleases&label=Release&sort=date&style=flat)](https://github.com/MCC321-QC/eMixedNiteNG/releases/latest) [![Download](https://img.shields.io/github/downloads/MCC321-QC/eMixedNiteNG/total?label=Downloads&style=flat)](https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v4.0/eMixedNiteNG_4_0.pthm) [![Crowdin](https://badges.crowdin.net/eMixedNiteNG/localized.svg)](https://crowdin.com/project/eMixedNiteNG) [![Ko-fi Badge](https://img.shields.io/badge/Tip%20me%20on%20Ko--fi-ff5f5f)](https://ko-fi.com/MCC321)
+# eMixedNiteNG [![Release](https://img.shields.io/github/v/release/gOOvER/eMixedNiteNG?display_name=release&include_prereleases&label=Release&sort=date&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Download](https://img.shields.io/github/downloads/gOOvER/eMixedNiteNG/total?label=Downloads&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Crowdin](https://badges.crowdin.net/eMixedNiteNG/localized.svg)](https://crowdin.com/project/eMixedNiteNG) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 **_eMixedNiteNG_** features a lot of personalization possibilities, you can get a **simple clean interface** as well as an **advanced interface** that offers a lot of information about your games thanks to various extensions created by the Playnite community. This theme offers both Details View and Grid View almost the same way, has a lot of features like support for game video trailers in the background or cover banners (Included in this theme). Don't forget to check the [installation tutorial](#how-to-install) below and the [FAQ section](#known-bugs--faq) before creating an issue.
 <details>
   <summary>Table of contents</summary>
@@ -40,7 +40,7 @@ _eMixedNiteNG_ is a theme for [Playnite](https://playnite.link/) based on [emina
 
 ## Latest Update
 
-* [eMixedNiteNG v4.0](https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v4.0/eMixedNiteNG_4_0.pthm)<br>
+* [eMixedNiteNG Latest Release](https://github.com/gOOvER/eMixedNiteNG/releases/latest)<br>
 <br>
 
 ![Demo Gif](screenshots/README_Images/Demo1.gif)<br>
@@ -599,16 +599,18 @@ section of Playnite and no longuer control "Game(s) Selected Cover Outline"
 
 ## Links
 
-- [ ] **[Wiki](https://github.com/MCC321-QC/eMixedNiteNG/wiki)**<br>
-- [ ] **[Issues](https://github.com/MCC321-QC/eMixedNiteNG/issues)**<br>
-- [ ] **[Discussions](https://github.com/MCC321-QC/eMixedNiteNG/discussions)**<br>
+- [ ] **[Wiki](https://github.com/gOOvER/eMixedNiteNG/wiki)**<br>
+- [ ] **[Issues](https://github.com/gOOvER/eMixedNiteNG/issues)**<br>
+- [ ] **[Discussions](https://github.com/gOOvER/eMixedNiteNG/discussions)**<br>
 
 You can help translate this theme on **[Crowdin](https://crowdin.com/project/eMixedNiteNG)**<br>
 
 
 ## Support & Donate
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20gOOvER-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+
+Direct link: [https://ko-fi.com/goover](https://ko-fi.com/goover)
 
 ## License
 
