@@ -1,5 +1,5 @@
 _eMixedNiteNG_ is a theme for [Playnite](https://playnite.link/) based on [eminaguil's](https://github.com/eminaguil) [eMixedNite](https://github.com/eminaguil/eMixedNite)
-# eMixedNiteNG [![Release](https://img.shields.io/github/v/release/gOOvER/eMixedNiteNG?display_name=release&include_prereleases&label=Release&sort=date&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Download](https://img.shields.io/github/downloads/gOOvER/eMixedNiteNG/total?label=Downloads&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Crowdin](https://badges.crowdin.net/eMixedNiteNG/localized.svg)](https://crowdin.com/project/eMixedNiteNG) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+# eMixedNiteNG [![Release](https://img.shields.io/github/v/release/gOOvER/eMixedNiteNG?display_name=release&include_prereleases&label=Release&sort=date&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Download](https://img.shields.io/github/downloads/gOOvER/eMixedNiteNG/total?label=Downloads&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Crowdin](https://badges.crowdin.net/eMixedNiteNG/localized.svg)](https://crowdin.com/project/eMixedNiteNG) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat&logo=discord&logoColor=white)](https://dsc.gg/goover)
 **_eMixedNiteNG_** features a lot of personalization possibilities, you can get a **simple clean interface** as well as an **advanced interface** that offers a lot of information about your games thanks to various extensions created by the Playnite community. This theme offers both Details View and Grid View almost the same way, has a lot of features like support for game video trailers in the background or cover banners (Included in this theme). Don't forget to check the [installation tutorial](#how-to-install) below and the [FAQ section](#known-bugs--faq) before creating an issue.
 <details>
   <summary>Table of contents</summary>
@@ -608,6 +608,7 @@ You can help translate this theme on **[Crowdin](https://crowdin.com/project/eMi
 
 ## Support & Donate
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://dsc.gg/goover)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20gOOvER-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 
 Direct link: [https://ko-fi.com/goover](https://ko-fi.com/goover)
