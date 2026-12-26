@@ -1,16 +1,16 @@
 ThemeApiVersion: 2.10.0
 Id: eMixedNiteNG_4333b3b2-0374-43a1-a9eb-d27f3ea89ef8
-Name: eMixedNiteNG
+Name: eMixedNite Reforged
 Author: eminaguil, MCC321 & gOOvER
 Version: 4.0
 Links:
   - Name: Website
-    Url: https://playnite.goover.dev
+    Url: https://niteforge.dev
   - Name: GitHub
-    Url: https://github.com/gOOvER/eMixedNiteNG
+    Url: https://github.com/NiteForge/eMixedNite
+  - Name: Issues
+    Url: https://github.com/NiteForge/eMixedNite/issues
   - Name: Ko-fi
     Url: https://ko-fi.com/goover
   - Name: Wiki
-    Url: https://github.com/gOOvER/eMixedNiteNG/wiki
-  - Name: Translate
-    Url: https://crowdin.com/project/emixedniteng
+    Url: https://github.com/NiteForge/eMixedNite/wiki

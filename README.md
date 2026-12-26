@@ -1,5 +1,5 @@
 _eMixedNiteNG_ is a theme for [Playnite](https://playnite.link/) based on [eminaguil's](https://github.com/eminaguil) [eMixedNite](https://github.com/eminaguil/eMixedNite)
-# eMixedNiteNG [![Release](https://img.shields.io/github/v/release/gOOvER/eMixedNiteNG?display_name=release&include_prereleases&label=Release&sort=date&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Download](https://img.shields.io/github/downloads/gOOvER/eMixedNiteNG/total?label=Downloads&style=flat)](https://github.com/gOOvER/eMixedNiteNG/releases/latest) [![Crowdin](https://badges.crowdin.net/eMixedNiteNG/localized.svg)](https://crowdin.com/project/eMixedNiteNG) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat&logo=discord&logoColor=white)](https://dsc.gg/goover)
+# eMixedNite Reforged [![Release](https://img.shields.io/github/v/release/gOOvER/eMixedNite Reforged?display_name=release&include_prereleases&label=Release&sort=date&style=flat)](https://github.com/NiteForge/eMixedNite/releases/latest) [![Download](https://img.shields.io/github/downloads/gOOvER/eMixedNite Reforged/total?label=Downloads&style=flat)](https://github.com/NiteForge/eMixedNite/releases/latest) [![Crowdin](https://badges.crowdin.net/eMixedNite Reforged/localized.svg)](https://crowdin.com/project/eMixedNite Reforged) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat&logo=discord&logoColor=white)](https://dsc.gg/goover)
 **_eMixedNiteNG_** features a lot of personalization possibilities, you can get a **simple clean interface** as well as an **advanced interface** that offers a lot of information about your games thanks to various extensions created by the Playnite community. This theme offers both Details View and Grid View almost the same way, has a lot of features like support for game video trailers in the background or cover banners (Included in this theme). Don't forget to check the [installation tutorial](#how-to-install) below and the [FAQ section](#known-bugs--faq) before creating an issue.
 <details>
   <summary>Table of contents</summary>
@@ -40,7 +40,7 @@ _eMixedNiteNG_ is a theme for [Playnite](https://playnite.link/) based on [emina
 
 ## Latest Update
 
-* [eMixedNiteNG Latest Release](https://github.com/gOOvER/eMixedNiteNG/releases/latest)<br>
+* [eMixedNite Reforged Latest Release](https://github.com/NiteForge/eMixedNite/releases/latest)<br>
 <br>
 
 ![Demo Gif](screenshots/README_Images/Demo1.gif)<br>
@@ -54,18 +54,18 @@ Demo Gif<br>
 - Both Grid and Detail views can be set independently
 - Support for a lot of extension made by the Playnite community
 - Offers almost 100 different options to personalize your game library with the extension [ThemeModifier](https://github.com/Lacro59/playnite-thememodifier-plugin)
-- This theme is translated in a few languages (Translated by the community on [Crowdin](https://crowdin.com/project/eMixedNiteNG))
+- This theme is translated in a few languages (Translated by the community on [Crowdin](https://crowdin.com/project/eMixedNite Reforged))
 - Integrate game video trailer from the extension [Extra MetaData Loader](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#extensions) in the background
 - Include cover banners based on source/platform without any extension or user interation
-- Support for cover and background function in [BackgroundChanger](https://github.com/Lacro59/playnite-backgroundchanger-plugin) (~~Will be better implemented soon!~~ [Done!](https://github.com/MCC321-QC/eMixedNiteNG/commit/73751b7314770ee404a310837673ed8a91b74dae))
+- Support for cover and background function in [BackgroundChanger](https://github.com/Lacro59/playnite-backgroundchanger-plugin) (~~Will be better implemented soon!~~ [Done!](https://github.com/MCC321-QC/eMixedNite Reforged/commit/73751b7314770ee404a310837673ed8a91b74dae))
 - Support for showing how much Steam in-game player there is from the extension [Steam News and Players Viewer](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#extensions)
 - Almost every element in the UI is multi-line enabled/auto-resize to ensure the best compatibility with every personalization possibilities
 - Can show Steam latest news and reviews for your games from the extensions [Steam News and Players Viewer](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#extensions) and [Steam Reviews Viewer](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#extensions)
 - Can show available languages and spec requirements for your games from the extensions [SystemChecker](https://github.com/Lacro59/playnite-systemchecker-plugin) and [CheckLocalizations](https://github.com/Lacro59/playnite-checklocalizations-plugin)
 - Can show success locked/unlocked in a few ways from the extension [SuccessStory](https://github.com/Lacro59/playnite-successstory-plugin)
 - Can show your gameplay history and gameplay capture for each game from the extensions [GameActivity](https://github.com/Lacro59/playnite-gameactivity-plugin) and [ScreenshotVisualizer](https://github.com/Lacro59/playnite-screenshotsvisualizer-plugin)
-- Support for [DuplicateHider](https://github.com/felixkmh/DuplicateHider) in Detail List and Grid List
-- Custom Font in the title (need to be installed, check [Step 3](#step-3-install-the-title-font) below, optional)<br>
+- Support forÂ [DuplicateHider](https://github.com/felixkmh/DuplicateHider)Â in Detail List and Grid List
+- Custom Font in the titleÂ (need to be installed,Â check [Step 3](#step-3-install-the-title-font)Â below, optional)<br>
 
 <details><summary>Preview of some controls</summary><ol><br>
   
@@ -105,16 +105,16 @@ Expander
 
 ### _Step 1_: Install the theme
 
-Double-click or drag and drop the file in Playnite to install it or install it from Playnite using the Add-ons Menu(F9)<br>
+Double-click or drag and dropÂ theÂ fileÂ in PlayniteÂ to install it or install it from Playnite using the Add-ons Menu(F9)<br>
 
-* [eMixedNiteNG 4.0](https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v4.0/eMixedNiteNG_4_0.pthm)<br>
+* [eMixedNite Reforged 4.0](https://github.com/MCC321-QC/eMixedNite Reforged/releases/download/v4.0/eMixedNiteNG_4_0.pthm)<br>
 <br>
 
 
-### _Step 2_: Configure your Settings
+### _Step 2_:Â Configure your Settings
 
 (_recommended_ **Updated with v4.0**)<br>
-I share the settings I use so you can get the same result as in the showcased screenshots.
+I share the settings I useÂ so you can get the same result as in the showcased screenshots.
 I strongly recommend that you test all the options so you can personalize it like you want.
 Don't forget that you need the extension [ThemeModifier](https://github.com/Lacro59/playnite-thememodifier-plugin) to edit/save any settings. You can use the
 "Quick settings wheels" to have quick access to some settings. When you have the desired settings,
@@ -123,20 +123,20 @@ You can then enter your new settings in the constant menu of the extension [Them
 
 - [ ] You can use the arrow on your keyboard to change value one by one if you want to be more precise.<br>
 
-- [ ] I recommend you use vertical cover images for better compatibility. (But you can adjust the settings to use other forms/ratio of covers)<br>
+- [ ] I recommend you use vertical cover images for better compatibility. (But you can adjust the settingsÂ to use other forms/ratio of covers)<br>
 
-* [Playnite Settings](https://github.com/MCC321-QC/eMixedNiteNG/wiki)<br>
+* [Playnite Settings](https://github.com/MCC321-QC/eMixedNite Reforged/wiki)<br>
 <br>
 
 
 ### _Step 3_: Install the title font
 
 (_Optional_)<br>
-You will also need the font I use to have the upper case letter style in the title. (_Font found in the SummerNite Theme_)
+You will also need the font I use to have the upper case letter style in the title.Â (_Font found in the SummerNite Theme_)
 You can install it by just clicking the .ttf file but you will need to do it each time you restart your computer.
 To fix this, you need to add the font to the registry too. You can do so by clicking the file called InstallFont.<br>
 
-* [eMixedNiteNG Font](https://github.com/MCC321-QC/eMixedNiteNG/releases/download/v4.0/eMixedNiteNG_Font.zip)<br>
+* [eMixedNite Reforged Font](https://github.com/MCC321-QC/eMixedNite Reforged/releases/download/v4.0/eMixedNiteNG_Font.zip)<br>
 <br>
 
 
@@ -145,7 +145,7 @@ To fix this, you need to add the font to the registry too. You can do so by clic
 (_Optional_ **Updated with version 3.61**)<br>
 The theme can show an icon based on the platform of the game on top of the Playnite banner (if enabled) or platform banner. For this you will need to set your 
 icon for each platforms in order to load the icon on the banner correctly. I made a little collection (Not ready yet) so you don't need to search them all. 
-To apply an icon, open the Library Manager(CTRL+W) and apply an icon for each platform by clicking on "Select Icon" in the icon section. You can also disable 
+To apply an icon, open the Library Manager(CTRL+W) and apply an icon for each platform by clicking on "Select Icon" in the iconÂ section. You can also disable 
 the library banner in the settings to show library icons on banners. Icons for most Library are also included in this theme.<br>
 
 * [Platform Icons](#) (Coming soon!)<br>
@@ -154,9 +154,9 @@ the library banner in the settings to show library icons on banners. Icons for m
 
 ## Conclusion:
 
-You will see below the list of all the plugins this theme support, thanks to [darklinkpower](https://github.com/darklinkpower) for letting me use his code
-from the [Stardust](https://github.com/darklinkpower/Stardust) theme that integrate the video trailer in eMixedNiteNG and finally a **big fat thanks** to [eminaguil](https://github.com/eminaguil) for
-his awesome works and for letting me modify his theme.<br>
+You will see below the list of allÂ the plugins this themeÂ support,Â thanks toÂ [darklinkpower](https://github.com/darklinkpower)Â for letting me use his code
+from theÂ [Stardust](https://github.com/darklinkpower/Stardust)Â themeÂ that integrate the video trailer in eMixedNite Reforged and finally a **big fat thanks** toÂ [eminaguil](https://github.com/eminaguil) for
+his awesome works and for letting me modifyÂ his theme.<br>
 
 <details><summary>Preview screenshots</summary><ol><br>
   
@@ -171,10 +171,10 @@ his awesome works and for letting me modify his theme.<br>
 <img src="screenshots/screenshot_03.png">
 
 <img src="screenshots/README_Images/VideoPlaying1.png"><br>
-**It look like this when you play video trailer not using the option to hide the "Top Part".**
+**ItÂ look like this when you play video trailerÂ not using the option to hide the "Top Part".**
 
 <img src="screenshots/README_Images/VideoPlaying2.png"><br>
-**It look like this when you play video trailer using the option to hide the "Top Part".**
+**ItÂ look like this when you play video trailerÂ using the option to hide the "Top Part".**
 </ol></details><br>
 
 
@@ -183,7 +183,7 @@ his awesome works and for letting me modify his theme.<br>
 These plugin are supported but **not needed**, feel free to only use the ones you are interested in. The only
 extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/playnite-thememodifier-plugin) and [Theme Options](https://github.com/ashpynov/ThemeOptions) so you can edit/save settings and edit the color pattern.<br>
 
-- [ ] Source/Platform Banners are include in eMixedNiteNG and are not loaded from the plugin [ThemeExtras](https://github.com/felixkmh/ThemeExtras-for-Playnite)<br>
+- [ ] Source/Platform Banners are include in eMixedNite Reforged and are not loaded from the plugin [ThemeExtras](https://github.com/felixkmh/ThemeExtras-for-Playnite)<br>
 
 <details><summary>Show supported plugins</summary><ol><br>
 
@@ -225,17 +225,17 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
   - Fixed some performance issue
     - Should be smoother when selecting another game
     - Global performance seems better too
-    - Added a section with a tutorial on how to reduce lag and optimize your library in the wiki called [Reduce Lag](https://github.com/MCC321-QC/eMixedNiteNG/wiki/Reduce-Lag)
-    - Be sure to check the [new section](https://github.com/MCC321-QC/eMixedNiteNG/wiki/Reduce-Lag) in the wiki as there is some important new information reguarding performance when using eMixedNiteNG
-  - Fixed [Background Changer](https://github.com/Lacro59/playnite-backgroundchanger-plugin) animated background not working ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/68) by [sovalyeler](https://github.com/sovalyeler))
-  - Added support for the plugin [GOG Second Class Game Watcher](https://playnite.link/addons.html#GOGSecondClassGameWatcher_2661ddac-946a-4fee-ba80-3ece762cb64b) by [darklinkpower](https://github.com/darklinkpower) ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/64) by [Andei](https://github.com/Andei))
-  - Added some missing banners ([Done](https://github.com/MCC321-QC/eMixedNiteNG/pull/67) by [elpideus](https://github.com/elpideus))
+    - Added a section with a tutorial on how to reduce lag and optimize your library in the wiki called [Reduce Lag](https://github.com/MCC321-QC/eMixedNite Reforged/wiki/Reduce-Lag)
+    - Be sure to check the [new section](https://github.com/MCC321-QC/eMixedNite Reforged/wiki/Reduce-Lag) in the wiki as there is some important new information reguarding performance when using eMixedNite Reforged
+  - Fixed [Background Changer](https://github.com/Lacro59/playnite-backgroundchanger-plugin) animated background not working ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/68) by [sovalyeler](https://github.com/sovalyeler))
+  - Added support for the plugin [GOG Second Class Game Watcher](https://playnite.link/addons.html#GOGSecondClassGameWatcher_2661ddac-946a-4fee-ba80-3ece762cb64b) by [darklinkpower](https://github.com/darklinkpower) ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/64) by [Andei](https://github.com/Andei))
+  - Added some missing banners ([Done](https://github.com/MCC321-QC/eMixedNite Reforged/pull/67) by [elpideus](https://github.com/elpideus))
     - Banner for FitGirl added
     - Banner for DODI added
     - Banner for RexaGames added
   - Updated localization
-    - Portuguese updated ([Done](https://github.com/MCC321-QC/eMixedNiteNG/pull/66/files#diff-763dd17f8a1436502ded67a1d841d71d6ea474a810d9ad926e7e0afa42909866) by [cesarjuniorgravatai](https://crowdin.com/profile/cesarjuniorgravatai))
-    - Ukrainian updated ([Done](https://github.com/MCC321-QC/eMixedNiteNG/pull/66/files#diff-73811b5d6f38852fd093076989cb0967b40a382e4695f0481a123caa16df10d9) by [SmithMD24](https://crowdin.com/profile/smithmd24))
+    - Portuguese updated ([Done](https://github.com/MCC321-QC/eMixedNite Reforged/pull/66/files#diff-763dd17f8a1436502ded67a1d841d71d6ea474a810d9ad926e7e0afa42909866) by [cesarjuniorgravatai](https://crowdin.com/profile/cesarjuniorgravatai))
+    - Ukrainian updated ([Done](https://github.com/MCC321-QC/eMixedNite Reforged/pull/66/files#diff-73811b5d6f38852fd093076989cb0967b40a382e4695f0481a123caa16df10d9) by [SmithMD24](https://crowdin.com/profile/smithmd24))
   - Theme API updated to 2.8.0
 
 - **_Version: 3.96_**
@@ -246,7 +246,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
 - **_Version: 3.95_**
   - Added support for plugin [Web Explorer](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#extensions) from [darklinkpower](https://github.com/darklinkpower)
     - You can only edit the height of the panel manually in the constant file for now
-  - Added trigger to disable visibility of game background image when video is visible ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/51) by [STOPchris1](https://github.com/STOPchris1))
+  - Added trigger to disable visibility of game background image when video is visible ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/51) by [STOPchris1](https://github.com/STOPchris1))
 
 - **_Version: 3.91_**
   - Change constant file default values for 2K display
@@ -256,14 +256,14 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
   - Added missing file for the option "Windows 11 rounded corner disabled" in ThemeOptions
 
 - **_Version: 3.90_**
-  - Fixed details panel when option for 1 column is enabled ([Asked ](https://github.com/MCC321-QC/eMixedNiteNG/issues/49)by [xCeeTee](https://github.com/xCeeTee))
+  - Fixed details panel when option for 1 column is enabled ([Asked ](https://github.com/MCC321-QC/eMixedNite Reforged/issues/49)by [xCeeTee](https://github.com/xCeeTee))
     - All the item will now be visible
     - Margins still need to be worked on for when this option is enabled
   - Added support for plugin [Theme Options](https://github.com/ashpynov/ThemeOptions) from [ashpynov](https://github.com/ashpynov)
-    - Added a preset to enable/disable rounded corner for Windows 11 ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/48) by [lionnesquaer](https://github.com/lionnesquaer))
+    - Added a preset to enable/disable rounded corner for Windows 11 ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/48) by [lionnesquaer](https://github.com/lionnesquaer))
     - Added a preset to change the Playnite logo of the theme
       - There is 5 Playnite logo you can choose from
-      - eMixedNiteNG logo is enabled by default
+      - eMixedNite Reforged logo is enabled by default
       - To re-enable the default Playnite logo, go in the plugin settings of [Theme Options](https://github.com/ashpynov/ThemeOptions)
   - Re-added both details view value horizontal alignement options
     - Removed Global Text banner vertical and horizontal alignment options from [ThemeModifier](https://github.com/ashpynov/ThemeOptions?tab=readme-ov-file) file
@@ -273,7 +273,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
 
 - **_Version: 3.85_**
   - Reworked details panel in game view of both grid view and details View
-    - Added icons for each category ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/45) by [misspent](https://github.com/misspent))
+    - Added icons for each category ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/45) by [misspent](https://github.com/misspent))
     - Added margin between each category for better distinction
     - Added "Date Added" text category (Not clickable)
     - Added "Installation Folder" button category
@@ -310,15 +310,15 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
   - Added some missing banners
 
 - **_Version: 3.75_**
-  - Added support for plugin [Playnite Sound Mod](https://github.com/ashpynov/PlayniteSound) from [ashpynov](https://github.com/ashpynov), [cnapolit](https://github.com/cnapolit) and [Joyrider3774](https://github.com/joyrider3774) ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/15) by [Mellified](https://github.com/Mellified))
+  - Added support for plugin [Playnite Sound Mod](https://github.com/ashpynov/PlayniteSound) from [ashpynov](https://github.com/ashpynov), [cnapolit](https://github.com/cnapolit) and [Joyrider3774](https://github.com/joyrider3774) ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/15) by [Mellified](https://github.com/Mellified))
     - Can show name of currently played song and a control to Play/Pause music ([Preview](https://private-user-images.githubusercontent.com/69739155/377846856-42a79aea-8764-4268-94cc-74ac3d8fc5bd.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjk0Mjc1MjYsIm5iZiI6MTcyOTQyNzIyNiwicGF0aCI6Ii82OTczOTE1NS8zNzc4NDY4NTYtNDJhNzlhZWEtODc2NC00MjY4LTk0Y2MtNzRhYzNkOGZjNWJkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEwMjAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMDIwVDEyMjcwNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJiNTJlMWJhOWI1ZDFjY2QwNGZjYWRjNmM3ZjJiYzM3ZWEyZTg0OWVjYzZjODVhY2UwODI5NzllYmMzMmRjN2YmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.8vnzwfH3QtiKoVFKAVnLNaGB2nkbcHjupsZgXKs7QUU))
     - Visibility set to false by default, can be changed in plugin [ThemeModifier](https://github.com/Lacro59/playnite-thememodifier-plugin)
   - Bug with [Playnite Sound Mod](https://github.com/ashpynov/PlayniteSound) when pausing music and selecting another game
     - If you pause music then change game then go back to initial game you will not be able to play/unpause music
     - To fix this just click on another game that has music
-  - Added support for plugin [BackToGame](https://github.com/ashpynov/BackToGame) from [ashpynov](https://github.com/ashpynov) ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/34) by [BLACK4585](https://github.com/BLACK4585))
+  - Added support for plugin [BackToGame](https://github.com/ashpynov/BackToGame) from [ashpynov](https://github.com/ashpynov) ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/34) by [BLACK4585](https://github.com/BLACK4585))
     - Will show an icon after the play button if you have the plugin installed and a game is running
-  - Removed white border around Playnite window ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/40) by [danjiss](https://github.com/danjiss))
+  - Removed white border around Playnite window ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/40) by [danjiss](https://github.com/danjiss))
     - This also disable rounded corner for Playnite window in Windows 11
   - Fixed Button of plugin [CheckDLC](https://github.com/Lacro59/playnite-checkdlc-plugin) being always visible
     - Button will now be shown only when game has DLC and plugin is installed
@@ -326,7 +326,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
     - Better performance when using background function of this plugin
     - Fixed problem when function for covers was set to off resulting in covers being not visible
     - I don't recommend using both cover and background function at the same time
-  - Added option to disable visibility of title if logo are enabled ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/29) by [Elaborendum](https://github.com/Elaborendum))
+  - Added option to disable visibility of title if logo are enabled ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/29) by [Elaborendum](https://github.com/Elaborendum))
     - Player currently playing from plugin [Steam News and Players Viewer](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#extensions) will now still be visible when title is disabled
     - Title visibility if logo are enabled set to true by default
     - You can change this setting in plugin [ThemeModifier](https://github.com/Elaborendum)
@@ -343,20 +343,20 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
     - Italian updated by [elpideus](https://crowdin.com/profile/elpideus)
     - localization files clean-up
     - Added support for few more language
-  - Added support for plugin [Game Relations](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) from darklinkpower ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/34) by [BLACK4585](https://github.com/BLACK4585))
-  - Added support for plugin [PlayNotes](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) from darklinkpower ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/34) by [BLACK4585](https://github.com/BLACK4585))
-  - Added support for plugin [Steam Store Screenshots](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) from darklinkpower ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/32) by [BLACK4585](https://github.com/BLACK4585))
+  - Added support for plugin [Game Relations](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) from darklinkpower ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/34) by [BLACK4585](https://github.com/BLACK4585))
+  - Added support for plugin [PlayNotes](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) from darklinkpower ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/34) by [BLACK4585](https://github.com/BLACK4585))
+  - Added support for plugin [Steam Store Screenshots](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) from darklinkpower ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/32) by [BLACK4585](https://github.com/BLACK4585))
   - Fixed how [Steam Reviews Viewers](https://github.com/darklinkpower/PlayniteExtensionsCollection?tab=readme-ov-file#generic) data visibility in expander is being triggered
     - Before update 3.6 you needed a link named "Steam Store" in the first 12 link that your game had if the game was not from Steam
     - Now you only need a link to the Steam game no matter the name of the link or the position in the list of links
   - Added rounded border for windows 11
-  - Added option for rounded border on covers in grid list ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/18) by [AAide](https://github.com/AAide))
+  - Added option for rounded border on covers in grid list ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/18) by [AAide](https://github.com/AAide))
     - Set to true by default
     - Setting added in [ThemeModifier](https://github.com/Lacro59/playnite-thememodifier-plugin) settings
   - Added shadow effect behind favorite icon on cover in grid list when info panel is disabled
-  - Expander height is now set automatically depending of the content inside ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/10) by [BanCrash](https://github.com/BanCrash))
+  - Expander height is now set automatically depending of the content inside ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/10) by [BanCrash](https://github.com/BanCrash))
     - Removed option "Global expander panel height" since its not used anymore
-  - Links will now wrap and go on a second line if not enough space ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/31) by [BLACK4585](https://github.com/BLACK4585))
+  - Links will now wrap and go on a second line if not enough space ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/31) by [BLACK4585](https://github.com/BLACK4585))
   - Removed option "Details view title horizontal alignment" from ThemeModifier settings
     - You can still change this setting in the constants.xaml file manually
   - Removed option "Grid view title horizontal alignment" from ThemeModifier settings
@@ -365,22 +365,22 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
     - You can still change this setting in the constants.xaml file manually"
 
 - **_Version: 3.5_**
-  - Localized files from the [language pack](https://github.com/MCC321-QC/eMixedNiteNG-Language-Pack) are now included in the theme
-    - [eMixedNiteNG Language Pack](https://github.com/MCC321-QC/eMixedNiteNG-Language-Pack) is no longuer needed and can be uninstalled safely
+  - Localized files from the [language pack](https://github.com/MCC321-QC/eMixedNite Reforged-Language-Pack) are now included in the theme
+    - [eMixedNite Reforged Language Pack](https://github.com/MCC321-QC/eMixedNite Reforged-Language-Pack) is no longuer needed and can be uninstalled safely
     - Updated localization
   - Added random game selector button in top panel
   - Fixed bug when various options are not showing in a menu
-    - This fix game play action not being shown while addind a new game session in [GameActivity](https://github.com/Lacro59/playnite-gameactivity-plugin) plugin ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/12) by [BanCrash](https://github.com/BanCrash))
-  - Fixed some platform banners name ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/14) by [arshesney](https://github.com/arshesney))
+    - This fix game play action not being shown while addind a new game session in [GameActivity](https://github.com/Lacro59/playnite-gameactivity-plugin) plugin ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/12) by [BanCrash](https://github.com/BanCrash))
+  - Fixed some platform banners name ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/14) by [arshesney](https://github.com/arshesney))
     - Added some store banners ([Thanks](https://playnite.link/forum/thread-801-post-8546.html#pid8546) to [Mellified](https://github.com/Mellified))
-    - Fixed EA app banner after updating from Origin ([Thanks](https://github.com/MCC321-QC/eMixedNiteNG/issues/16) to [blackparadox](https://github.com/blackparadox))
+    - Fixed EA app banner after updating from Origin ([Thanks](https://github.com/MCC321-QC/eMixedNite Reforged/issues/16) to [blackparadox](https://github.com/blackparadox))
     - You may have to change the source of games from this library manually
-  - Added installation size field in game details panel ([Done](https://github.com/MCC321-QC/eMixedNiteNG/pull/13) by [BanCrash](https://github.com/MCC321-QC/eMixedNiteNG/issues?q=is%3Apr+author%3ABanCrash))
+  - Added installation size field in game details panel ([Done](https://github.com/MCC321-QC/eMixedNite Reforged/pull/13) by [BanCrash](https://github.com/MCC321-QC/eMixedNite Reforged/issues?q=is%3Apr+author%3ABanCrash))
     - Can be toggle on and off in playnite settings
   - Added support for Steam in-game player data from plugin [NewsViewer](https://github.com/darklinkpower/PlayniteExtensionsCollection#generic)
     - Data will show after the game title for any Steam game and for games that have a link to the steam store page of said game
     - Visibility can be toggle in the settings of [NewsViewer](https://github.com/darklinkpower/PlayniteExtensionsCollection#generic) in Add-ons menu
-  - Added Theme icons for almost all library for plugin DuplicateHider ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/17) by [xCeeTee](https://github.com/xCeeTee))
+  - Added Theme icons for almost all library for plugin DuplicateHider ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/17) by [xCeeTee](https://github.com/xCeeTee))
   - Added animation to top part element like play video toggle button or feature panel when the option to toggle off top part is activated and a video is playing
 
 - **_Version: 3.1_**
@@ -395,7 +395,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
 
 - **_Version: 3.0_**
   - Game banners system as been reworked
-      - Platform banners are now included in the theme ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/8) by [daephx](https://github.com/daephx))
+      - Platform banners are now included in the theme ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/8) by [daephx](https://github.com/daephx))
           - You can safely delete banners from library manager
           - You can add custom png platform banners in the "PlatformsExtra" folder in the theme installation folder
       - Platform icons are untouched so are still loaded from the library manager
@@ -403,7 +403,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
       - Store/library banners are now linked to the source name and not the library name
           - Added source banners and icons for almost all library plugins
           - You can add custom png source banners/icon in the "Stores" folder in the theme installation folder
-      - Added a setting to enable Playnite library banner ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/8) by [daephx](https://github.com/daephx))
+      - Added a setting to enable Playnite library banner ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/8) by [daephx](https://github.com/daephx))
           - Playnite banner is set to be visible when the game library is Playnite and the game as no source banner
           - The banner is binded to the library banner visibility setting
           - Platform icon can be visible on the Playnite banner if icon setting is enable
@@ -433,7 +433,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
   - Added a trigger to the visibility of settings in all quick settings wheels
       - All quick settings wheel now show only the needed settings for the present situation
   - Added height setting for the bottom blurring effect of the background image in game view ([Asked](https://playnite.link/forum/thread-801-post-8479.html#pid8479) by [DrAlexander](https://playnite.link/forum/user-3046.html))
-  - Fixed game score order in details panel to have same order as default theme ([Done](https://github.com/MCC321-QC/eMixedNiteNG/pull/9) by [BanCrash](https://github.com/BanCrash))
+  - Fixed game score order in details panel to have same order as default theme ([Done](https://github.com/MCC321-QC/eMixedNite Reforged/pull/9) by [BanCrash](https://github.com/BanCrash))
   - Fixed background of some element being visible when said element is disabled in the settings
       - Top features panel background will now not be visible when plugin setting is disabled
       - Links panel background and label will now not be visible when Playnite setting is disabled
@@ -451,7 +451,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
   * Trigger PlayCount value to show "Not Played" instead of "0"
     * Add "times" after PlayCount Value
     * Will show "time" if selected game was played only once
-  * Added support for multiline in most GameView element ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/7) by [BanCrash](https://github.com/BanCrash))
+  * Added support for multiline in most GameView element ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/7) by [BanCrash](https://github.com/BanCrash))
     * Added to quick settings wheels, button panel, game info panel, HLTB text and Expander headers
     * Fixed vertical margin between each "row" in game info in top panel
   * Fixed cover vertical alignement when logo big enough to push down game information in top panel
@@ -461,7 +461,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
     * Both horizontal alignement settings in constant menu of [ThemeModifier](https://github.com/Lacro59/playnite-thememodifier-plugin) now work as it should
 
 * **_Version: 2.80_**
-  * Added game play count in game view ([Asked](https://github.com/MCC321-QC/eMixedNiteNG/issues/2) by [BanCrash](https://github.com/BanCrash))
+  * Added game play count in game view ([Asked](https://github.com/MCC321-QC/eMixedNite Reforged/issues/2) by [BanCrash](https://github.com/BanCrash))
     * Added constants for both details/grid views
     * Added in game view quick setting wheel for both details/grid views
   * Fixed Source Title being visible when it should not
@@ -483,7 +483,7 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
   * Fix Banner/Cover no fitting in GridList when set too small
   * Centering of some elements
   * Added localization string to every Tooltip and Title
-  * The extension [eMixedNiteNG Language Pack](https://github.com/MCC321-QC/eMixedNiteNG-Language-Pack) is now needed to run this theme correctly
+  * The extension [eMixedNite Reforged Language Pack](https://github.com/MCC321-QC/eMixedNite Reforged-Language-Pack) is now needed to run this theme correctly
     * Almost every tooltip will not work and some title too if you dont install it
   * Added completion status translation system from [eMixedNite](https://github.com/eminaguil/eMixedNite)(Thanks to [eminaguil](https://github.com/eminaguil)!)
     * Use the same values you have in your Library Manager(CTRL+W)
@@ -522,15 +522,15 @@ extension I strongly recommend is [ThemeModifier](https://github.com/Lacro59/pla
 * **_Version: 2.1_**
   * Added support for plugin News Viewer
     * New "Game News" title in expander
-    * New "Latest News" element in expander 
+    * New "Latest News" element in expanderÂ 
 <br>
 
 * **_Version: 2.0_**
   * Playnite 9 support, no longuer working in Playnite 8
   * Added support for plugin button of SystemChecker and CheckLocalizations
   * All covers/banners in Grid List, Grid View and Details View have their own constant so they can be set differently
-  * Constant GridListCoverOutlineVisible now control visibility of "Grid item border width" found in the Grid View settings 
-section of Playnite and no longuer control "Game(s) Selected Cover Outline"
+  * Constant GridListCoverOutlineVisible now control visibility of "Grid item border width" found in the Grid View settingsÂ 
+section of Playnite andÂ no longuer control "Game(s) Selected Cover Outline"
     * Settings of "Grid item border width" can be set to a maximum value of "4"
     * "Game(s) Selected Cover Outline" now forced-on
   * Change expander style with the new one that first appeared in eMixedNite version 2.20
@@ -578,32 +578,32 @@ section of Playnite and no longuer control "Game(s) Selected Cover Outline"
 ## Known Bugs / FAQ
 <br>
 
-**Playnite does not look the same as the screenshot after installing the theme.**
-- Be sure to check my settings (check [Step 2](#step-2configure-your-settings) higher in the ReadMe).<br>
+**PlayniteÂ does not look the same as the screenshot after installing the theme.**
+- Be sure to check my settings (checkÂ [Step 2](#step-2configure-your-settings) higher in the ReadMe).<br>
 
 **My settings does not save when Playnite restart.**
 - You need to save your settings in the constant menu of the extension [ThemeModifer](https://github.com/Lacro59/playnite-thememodifier-plugin).<br>
 
-~~**My covers are missing in GameView.**~~ Fixed in [v3.75](https://github.com/MCC321-QC/eMixedNiteNG/commit/73751b7314770ee404a310837673ed8a91b74dae)
+~~**My covers are missing in GameView.**~~ Fixed in [v3.75](https://github.com/MCC321-QC/eMixedNite Reforged/commit/73751b7314770ee404a310837673ed8a91b74dae)
 - ~~Its a bug with the extension [BackgroundChanger](https://github.com/Lacro59/playnite-backgroundchanger-plugin). Disable said extension.~~ <br>
 
 **My covers are not rounded in both bottom corners after changing various settings.**
 - Go to GridView and back to DetailsView or Vice&Versa or restart Playnite.<br>
 
 **I don't know where to add banners/icons for this theme.**
-- Refer to this [discussion](https://github.com/MCC321-QC/eMixedNiteNG/discussions/30) for more info.<br>
+- Refer to this [discussion](https://github.com/MCC321-QC/eMixedNite Reforged/discussions/30) for more info.<br>
 
 **The UI becomes laggy when using this theme.**
-- Refer to [this](https://github.com/MCC321-QC/eMixedNiteNG/wiki/Reduce-Lag) fore more info.<br>
+- Refer to [this](https://github.com/MCC321-QC/eMixedNite Reforged/wiki/Reduce-Lag) fore more info.<br>
 <br>
 
 ## Links
 
-- [ ] **[Wiki](https://github.com/gOOvER/eMixedNiteNG/wiki)**<br>
-- [ ] **[Issues](https://github.com/gOOvER/eMixedNiteNG/issues)**<br>
-- [ ] **[Discussions](https://github.com/gOOvER/eMixedNiteNG/discussions)**<br>
+- [ ] **[Wiki](https://github.com/NiteForge/eMixedNite/wiki)**<br>
+- [ ] **[Issues](https://github.com/NiteForge/eMixedNite/issues)**<br>
+- [ ] **[Discussions](https://github.com/NiteForge/eMixedNite/discussions)**<br>
 
-You can help translate this theme on **[Crowdin](https://crowdin.com/project/eMixedNiteNG)**<br>
+You can help translate this theme on **[Crowdin](https://crowdin.com/project/eMixedNite Reforged)**<br>
 
 
 ## Support & Donate
