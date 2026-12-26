@@ -127,7 +127,7 @@
 														<ControlTemplate>
 															<Border  BorderBrush="Transparent">
 																<Grid>
-																	<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21"
+																	<Label Content="î²ƒ" FontFamily="{StaticResource FontIcoFont}" FontSize="21"
 																		VerticalAlignment="Stretch" HorizontalAlignment="Center" Cursor="Hand"
 																		Foreground="{DynamicResource ButtonBackgroundBrush}" Name="MainCheckIcon"
 																	/>
@@ -181,7 +181,7 @@
 																			VerticalAlignment="Stretch" HorizontalAlignment="Center" Cursor="Hand"
 																			Foreground="{DynamicResource GlyphBrush}" Name="MainCheckIcon"
 																		/>                                                            
-																		<Label Content="" Name="CheckedIcon"
+																		<Label Content="î ‹" Name="CheckedIcon"
 																			FontSize="12" Margin="17,17,0,0"
 																			FontFamily="{StaticResource FontIcoFont}"                                                                     
 																			Foreground="{DynamicResource TextBrushDark}"
@@ -208,9 +208,9 @@
 													</Style.Triggers>
 												</Style>
 											</WrapPanel.Resources>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewCoverVisibility}" Name="DetailCoverCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewCoverVisibility}" Name="DetailCoverCheck" Tag="î¤”"
 												IsChecked="{DynamicResource DetailUseItmCovers}"/>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewBannerVisibility}" Name="DetailBannerCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewBannerVisibility}" Name="DetailBannerCheck" Tag="î±¾"
 												IsChecked="{DynamicResource DetailUseItmBanners}">
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -223,7 +223,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewBannerText}" Name="DetailImageCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewBannerText}" Name="DetailImageCheck" Tag="î¸Š"
 												IsChecked="{DynamicResource DetailUseItmImageBanners}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -239,7 +239,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewBannerPosition}" Name="DetailBannerPosCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewBannerPosition}" Name="DetailBannerPosCheck" Tag="îª¢"
 												IsChecked="{DynamicResource DetailUseItmHorizontalBanner}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -255,7 +255,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewLibraryBanners}" Name="DetailStoreCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewLibraryBanners}" Name="DetailStoreCheck" Tag="î·©"
 												IsChecked="{DynamicResource DetailUseItmStoreBanners}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -271,7 +271,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewLibraryIcons}" Name="DetailIconCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewLibraryIcons}" Name="DetailIconCheck" Tag="î½Ž"
 												IsChecked="{DynamicResource DetailUseItmIconBanners}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -287,7 +287,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewLogoVisibility}" Name="LogoCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewLogoVisibility}" Name="LogoCheck" Tag="î½‹"
 												IsChecked="{DynamicResource DetailLogoVisible}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -306,7 +306,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewTitleVisibility}" Name="TitleCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewTitleVisibility}" Name="TitleCheck" Tag="î¸Š"
 												IsChecked="{DynamicResource DetailTitleVisible}">
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -325,9 +325,9 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewPlayCountVisibility}" Name="DetailPlayCountCheck" Tag=""
+											<CheckBox ToolTip="{DynamicResource LOCGameViewPlayCountVisibility}" Name="DetailPlayCountCheck" Tag="î¥®"
 												IsChecked="{DynamicResource DetailPlayCount}" />
-											<CheckBox ToolTip="{DynamicResource LOCGameViewFeaturesPosition}" Name="FeaturesCheck" Tag="" 
+											<CheckBox ToolTip="{DynamicResource LOCGameViewFeaturesPosition}" Name="FeaturesCheck" Tag="î´·" 
 												IsChecked="{DynamicResource DetailThFeaturesAtTop}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -346,7 +346,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox>
-											<CheckBox ToolTip="{DynamicResource LOCGameViewHLTBVisibility}" Name="HLTBCheck" Tag="" 
+											<CheckBox ToolTip="{DynamicResource LOCGameViewHLTBVisibility}" Name="HLTBCheck" Tag="î¾Š" 
 												IsChecked="{DynamicResource DetailHLTBLabelsVisible}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -365,7 +365,7 @@
 													</Style>
 												</CheckBox.Style>
 											</CheckBox> 
-											<CheckBox ToolTip="{DynamicResource LOCGameViewSuccessStoryLists}" Name="SuccesCompactCheck" Tag="" 
+											<CheckBox ToolTip="{DynamicResource LOCGameViewSuccessStoryLists}" Name="SuccesCompactCheck" Tag="î  " 
 												IsChecked="{DynamicResource DetailSuccessToggleCompact}" >
 												<CheckBox.Style>
 													<Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
@@ -899,7 +899,7 @@
 																	TextWrapping="Wrap" FontFamily="Lato-Edited Edited-Uppercase"
 																	Foreground="{DynamicResource TextBrush}" Grid.Column="0">
 																<TextBlock.Effect>
-																	<DropShadowEffect ShadowDepth="4" RenderingBias="Quality" BlurRadius="2"/>
+																	<DropShadowEffect ShadowDepth="4" RenderingBias="Performance" BlurRadius="2"/>
 																</TextBlock.Effect>
 															</TextBlock>
 														</Grid>
@@ -935,17 +935,17 @@
 															</Grid.Style>
 															<Button ToolTip="{DynamicResource LOCBackToGame}" x:Name="BacktoGameButton"
 															Padding="0" Width="40" Height="40" Margin="0,0,10,5" Cursor="Hand" 
-															Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="24" 
+															Content="î¿”" FontFamily="{StaticResource FontIcoFont}" FontSize="24" 
 															Command="{PluginSettings Plugin=BackToGame, Path=ActivateGame}" 
 															Control.Visibility="{PluginSettings Plugin=BackToGame, Path=IsRunning, Converter={StaticResource BooleanToVisibilityConverter}}" />
 														</Grid>
 														<Button ToolTip="{DynamicResource LOCMoreAction}" x:Name="PART_ButtonMoreActions"
 															Padding="0" Width="40" Height="40" Margin="0,0,10,5" Cursor="Hand" 
-															Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="24" >
+															Content="î¾¢" FontFamily="{StaticResource FontIcoFont}" FontSize="24" >
 														</Button>
 														<Button x:Name="PART_ButtonEditGame" ToolTip="{DynamicResource LOCGameEditWindowTitle}"
 															Padding="0" Width="40" Height="40" Margin="0,0,10,5" Cursor="Hand" 
-															Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="24" >
+															Content="î¿¡" FontFamily="{StaticResource FontIcoFont}" FontSize="24" >
 														</Button>
 														<TextBlock Name="TtGameActivity" Visibility="Collapsed"
 															Tag="{PluginSettings Plugin=GameActivity, Path=LastDateTimeSession}" >
@@ -967,9 +967,7 @@
 																<Style TargetType="{x:Type Grid}">
 																	<Setter Property="Visibility" Value="Visible" />
 																	<Style.Triggers>
-																		<DataTrigger Binding="{PluginStatus Plugin=playnite-gameactivity-plugin, Status=Installed}" Value="False">
-																			<Setter Property="Visibility" Value="Collapsed" />
-																		</DataTrigger>
+																		<MultiDataTrigger><MultiDataTrigger.Conditions><Condition Binding="{PluginStatus Plugin=playnite-gameactivity-plugin, Status=Installed}" Value="False" /><Condition Binding="{PluginStatus Plugin=goover_GameActivityNG_Plugin, Status=Installed}" Value="False" /></MultiDataTrigger.Conditions><Setter Property="Visibility" Value="Collapsed" /></MultiDataTrigger>
 																		<DataTrigger Binding="{PluginSettings Plugin=GameActivity, Path=EnableIntegrationButton}" Value="False">
 																			<Setter Property="Visibility" Value="Collapsed" />
 																		</DataTrigger>
@@ -1153,9 +1151,13 @@
 																<Style TargetType="{x:Type Grid}" >
 																	<Setter Property="Visibility" Value="Visible" />
 																	<Style.Triggers>
-																		<DataTrigger Binding="{PluginStatus Plugin=playnite-checkdlc-plugin, Status=Installed}" Value="False">
+																		<MultiDataTrigger>
+																			<MultiDataTrigger.Conditions>
+																				<Condition Binding="{PluginStatus Plugin=playnite-checkdlc-plugin, Status=Installed}" Value="False" />
+																				<Condition Binding="{PluginStatus Plugin=goover_CheckDLCNG_Plugin, Status=Installed}" Value="False" />
+																			</MultiDataTrigger.Conditions>
 																			<Setter Property="Visibility" Value="Collapsed" />
-																		</DataTrigger>
+																		</MultiDataTrigger>
 																		<DataTrigger Binding="{PluginSettings Plugin=CheckDlc, Path=EnableIntegrationButton}" Value="False">
 																			<Setter Property="Visibility" Value="Collapsed" />
 																		</DataTrigger>
@@ -1193,10 +1195,10 @@
 															</Grid.ColumnDefinitions>
 
                                                             <Grid Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,5,0">
-                                                                <Label Content="" 
+                                                                <Label Content="î»®" 
 																	FontFamily="{StaticResource FontIcoFont}" FontSize="28" 
 																	VerticalAlignment="Bottom" HorizontalAlignment="Left" Foreground="{DynamicResource GlyphBrush}"/> 
-																<Label Margin="24,0,0,0" Content="" 
+																<Label Margin="24,0,0,0" Content="î¨¯" 
 																	FontFamily="{StaticResource FontIcoFont}" FontSize="13" 
 																	VerticalAlignment="Bottom" HorizontalAlignment="Left" Foreground="{DynamicResource TextBrush}"/> 
 															</Grid>
@@ -1220,7 +1222,7 @@
 															</Grid.ColumnDefinitions>
 
 															<Label Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,12,0"
-																Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="24" Foreground="{DynamicResource GlyphBrush}" />
+																Content="î±…" FontFamily="{StaticResource FontIcoFont}" FontSize="24" Foreground="{DynamicResource GlyphBrush}" />
 
 															<Label Grid.Column="1" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center"
 																Foreground="{DynamicResource TextBrushDark}" FontSize="18"
@@ -1314,7 +1316,7 @@
 															</Grid.ColumnDefinitions>
 
 															<Label Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,12,0"
-																Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="24" Foreground="{DynamicResource GlyphBrush}"/>
+																Content="î°¿" FontFamily="{StaticResource FontIcoFont}" FontSize="24" Foreground="{DynamicResource GlyphBrush}"/>
 															
 															<Label Grid.Column="1" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center"
 																Foreground="{DynamicResource TextBrushDark}" FontSize="18"
@@ -1340,7 +1342,7 @@
 															</Grid.ColumnDefinitions>
 
 															<Label Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,12,0"
-																Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="24" Foreground="{DynamicResource GlyphBrush}"/> 
+																Content="î¶¼" FontFamily="{StaticResource FontIcoFont}" FontSize="24" Foreground="{DynamicResource GlyphBrush}"/> 
 														
 															<Label Grid.Column="1" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,2,0,0"
 																Foreground="{DynamicResource TextBrushDark}" FontSize="18" FontFamily="Corbel" Typography.Capitals="AllSmallCaps" Content="{DynamicResource LOCGameViewProgression}"/>
@@ -1422,7 +1424,7 @@
                                                             </Grid.ColumnDefinitions>
 
                                                             <Label Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,9,0"
-																Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="27" Foreground="{DynamicResource GlyphBrush}"/>
+																Content="î¥®" FontFamily="{StaticResource FontIcoFont}" FontSize="27" Foreground="{DynamicResource GlyphBrush}"/>
 
                                                             <Label Grid.Column="1" Grid.ColumnSpan="3" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center"
 																Foreground="{DynamicResource TextBrushDark}" FontSize="18"
@@ -1489,7 +1491,7 @@
 															</Grid.Style>
 
 															<Label Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,12,0"
-																Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="27" Foreground="{DynamicResource GlyphBrush}"/>
+																Content="î±¹" FontFamily="{StaticResource FontIcoFont}" FontSize="27" Foreground="{DynamicResource GlyphBrush}"/>
 															
 															<Label Grid.Column="1" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,3,0,-3"
 																Foreground="{DynamicResource TextBrushDark}" FontSize="18" FontFamily="Corbel" 
@@ -1569,7 +1571,7 @@
 															</Style>
 														</Grid.Style>
 													
-														<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="29" 
+														<Label Content="î¾Š" FontFamily="{StaticResource FontIcoFont}" FontSize="29" 
 															VerticalAlignment="Center" HorizontalAlignment="Left" Foreground="{DynamicResource TextBrush}"
 															Visibility="{Binding ElementName=HLTBCheck, Path=IsChecked, Converter={StaticResource BooleanToVisibilityConverter}}" />
 														<StackPanel>
@@ -1753,7 +1755,7 @@
 															<ColumnDefinition Width="Auto"/>
 															<ColumnDefinition Width="*" />
 														</Grid.ColumnDefinitions>
-														<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,0,6,0"
+														<Label Grid.Column="0" Content="ï€›" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,0,6,0"
 															VerticalAlignment="Center" HorizontalAlignment="Center" 
 															ToolTip="{DynamicResource LOCGameViewSSUnlockedIconLabel}" Foreground="{StaticResource MixedRatingBrush}"
 															Tag="{PluginSettings Plugin=SuccessStory, Path=EnableIntegrationCompactUnlocked}" >
@@ -1783,7 +1785,7 @@
 																</Style>
 															</ContentControl.Style>
 														</ContentControl>
-														<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,0,6,0"
+														<Label Content="ï€š" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,0,6,0"
 															VerticalAlignment="Center" HorizontalAlignment="Center" 
 															ToolTip="{DynamicResource LOCGameViewSSLockedIconLabel}" Foreground="{DynamicResource TextBrushDark}"
 															Tag="{PluginSettings Plugin=SuccessStory, Path=EnableIntegrationCompactLocked}" >
@@ -1854,7 +1856,7 @@
 														</Grid.ColumnDefinitions>
 															
 														<Grid Grid.Column="0" ToolTip="{DynamicResource LOCGameViewSSCompactIconLabel}" Margin="-8,-3,0,0">															
-															<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="27" Margin="0,0,0,0"
+															<Label Content="î  " FontFamily="{StaticResource FontIcoFont}" FontSize="27" Margin="0,0,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Tag="{PluginSettings Plugin=SuccessStory, Path=Percent}" 
 																Foreground="{DynamicResource MixedRatingBrush}"
@@ -1947,7 +1949,7 @@
 														</Grid.ColumnDefinitions>
 														<Border Grid.Column="0" Grid.ColumnSpan="2" Background="{DynamicResource WindowBackgourndBrush}" Opacity="{DynamicResource DetailPanelOpacity}" 
 															CornerRadius="{DynamicResource ControlCornerRadius}" />
-														<Label Grid.Column="0" Margin="12,3,17,0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="25"
+														<Label Grid.Column="0" Margin="12,3,17,0" Content="î½±" FontFamily="{StaticResource FontIcoFont}" FontSize="25"
 															VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource TextBrush}"/>
 														<WrapPanel Grid.Column="1">
 															<WrapPanel.Resources>
@@ -1993,13 +1995,13 @@
 																		<ColumnDefinition Width="*" />
 																		<ColumnDefinition Width="Auto" />
 																	</Grid.ColumnDefinitions>
-																	<TextBlock Text=" " x:Name="UpArrow" 
+																	<TextBlock Text="îª‘ " x:Name="UpArrow" 
 																			VerticalAlignment="Center" HorizontalAlignment="Left" ToolTip="{DynamicResource LOCGameViewOpenExpanderHover}"
 																			Style="{DynamicResource BaseTextBlockStyle}" FontFamily="{StaticResource FontIcoFont}" 
 																			Foreground="{DynamicResource TextBrushDark}" FontSize="18" MinWidth="20" 
 																			FontWeight="Bold" Margin="2,0,2,0" Cursor="Hand"
 																			Grid.Column="1" TextAlignment="Center" />
-																	<TextBlock Text=" " x:Name="DownArrow" 
+																	<TextBlock Text="îªº " x:Name="DownArrow" 
 																			VerticalAlignment="Center" HorizontalAlignment="Left" ToolTip="{DynamicResource LOCGameViewCloseExpanderHover}"
 																			Style="{DynamicResource BaseTextBlockStyle}" FontFamily="{StaticResource FontIcoFont}" 
 																			Foreground="{DynamicResource TextBrushDark}" FontSize="18" MinWidth="20" 
@@ -2135,7 +2137,7 @@
 																	</Style.Triggers>
 																</Style>
 															</StackPanel.Style>
-															<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
+															<Label Content="î  " FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text="{DynamicResource LOCSuccessStoryAchievements}" Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}" Margin="4,0,4,0"/>	
@@ -2198,7 +2200,7 @@
 																	</Style.Triggers>
 																</Style>
 															</StackPanel.Style>
-															<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
+															<Label Content="î¥¿" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text="{DynamicResource LOCGameActivitiesTitle}" Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}" Margin="4,0,4,0"/>	
@@ -2236,7 +2238,7 @@
 																	</Style.Triggers>
 																</Style>
 															</StackPanel.Style>
-															<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
+															<Label Content="î¹£" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text="{DynamicResource LOCSsvTitle}" Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}" Margin="4,0,4,0"/>	
@@ -2260,7 +2262,7 @@
 																	</Style.Triggers>
 																</Style>
 															</StackPanel.Style>
-															<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
+															<Label Content="î¤¾" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text="{DynamicResource LOCStoreScreenShotsTitle}" Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}" Margin="5,0,4,0"/>
@@ -2280,13 +2282,13 @@
 																	</Style.Triggers>
 																</Style>
 															</StackPanel.Style>
-															<Label Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
+															<Label Content="î¾Š" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text=" Hltb " Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}"/>
 														</StackPanel>
 														<StackPanel Orientation="Horizontal" Margin="0,0,12,0" Name="ReviewViewerHeader">
-															<Label Margin="0,0,4,0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
+															<Label Margin="0,0,4,0" Content="î¿²" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarger}" 
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text="{DynamicResource LOCReview_Viewer_ReviewsLabel}" Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}"/>
@@ -2303,7 +2305,7 @@
 														</StackPanel>
 														<StackPanel Orientation="Horizontal" Name="NewsViewerHeader" Tag="{PluginSettings Plugin=NewsViewer, Path=ReviewsAvailable}"
 															Visibility="{Binding RelativeSource={RelativeSource Self}, Path=Tag, Converter={StaticResource BooleanToVisibilityConverter}}" >
-															<Label Margin="0,0,4,0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarge}" 
+															<Label Margin="0,0,4,0" Content="î±­" FontFamily="{StaticResource FontIcoFont}" FontSize="{DynamicResource FontSizeLarge}" 
 																VerticalAlignment="Center" HorizontalAlignment="Left" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock VerticalAlignment="Center" Text="{DynamicResource LOC_NewsViewer_NewsViewerControl_NewsLabel}" Typography.Capitals="SmallCaps"
 																Style="{DynamicResource BaseTextBlockStyle}" FontSize="{DynamicResource FontSizeLarge}"/>
@@ -2347,7 +2349,7 @@
 																	<TabItem >
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î´½" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCGameViewSSExpanderItemTitle}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>
@@ -2372,7 +2374,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î¥¾" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCGameViewSSTimeLineExpanderItem}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2397,7 +2399,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î½µ" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCGameViewSSUserStatsExpanderItem}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2444,7 +2446,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î¥½" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCGameViewGALastSessionExpanderItem}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2458,9 +2460,7 @@
 																					<DataTrigger Binding="{PluginSettings Plugin=GameActivity, Path=EnableIntegrationChartLog}" Value="False">
 																						<Setter Property="Visibility" Value="Collapsed" />
 																					</DataTrigger>
-																					<DataTrigger Binding="{PluginStatus Plugin=playnite-gameactivity-plugin, Status=Installed}" Value="False">
-																						<Setter Property="Visibility" Value="Collapsed" />
-																					</DataTrigger>
+																					<MultiDataTrigger><MultiDataTrigger.Conditions><Condition Binding="{PluginStatus Plugin=playnite-gameactivity-plugin, Status=Installed}" Value="False" /><Condition Binding="{PluginStatus Plugin=goover_GameActivityNG_Plugin, Status=Installed}" Value="False" /></MultiDataTrigger.Conditions><Setter Property="Visibility" Value="Collapsed" /></MultiDataTrigger>
 																				</Style.Triggers>
 																			</Style>
 																		</TabItem.Style>
@@ -2469,7 +2469,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î½†" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCGameViewGATimeSessionExpanderItem}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2483,9 +2483,7 @@
 																					<DataTrigger Binding="{PluginSettings Plugin=GameActivity, Path=EnableIntegrationChartTime}" Value="False">
 																						<Setter Property="Visibility" Value="Collapsed" />
 																					</DataTrigger>
-																					<DataTrigger Binding="{PluginStatus Plugin=playnite-gameactivity-plugin, Status=Installed}" Value="False">
-																						<Setter Property="Visibility" Value="Collapsed" />
-																					</DataTrigger>
+																					<MultiDataTrigger><MultiDataTrigger.Conditions><Condition Binding="{PluginStatus Plugin=playnite-gameactivity-plugin, Status=Installed}" Value="False" /><Condition Binding="{PluginStatus Plugin=goover_GameActivityNG_Plugin, Status=Installed}" Value="False" /></MultiDataTrigger.Conditions><Setter Property="Visibility" Value="Collapsed" /></MultiDataTrigger>
 																				</Style.Triggers>
 																			</Style>
 																		</TabItem.Style>
@@ -2494,7 +2492,7 @@
 																	<TabItem x:Name="eMnScreenShotsTab">
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î±Ÿ" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCSsvTitle}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2571,7 +2569,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î¤¾" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCStoreScreenShotsTitle}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="5,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2592,7 +2590,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="îµ‚" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text=" Hltb"  Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}"/>
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2624,7 +2622,7 @@
 																				<ColumnDefinition Width="*" /> 	
 																			</GridEx.ColumnDefinitions>	
 																			
-																			<Label Content="" FontFamily="{StaticResource FontIcoFont}" 
+																			<Label Content="î¶¼" FontFamily="{StaticResource FontIcoFont}" 
 																				Foreground="{PluginSettings Plugin=HowLongToBeat, Path=ColorFirst}" 
 																				FontSize="{DynamicResource FontSizeLarger}" Margin="40,0,24,0"/>
 																			<Label Content="{DynamicResource LOCHowLongToBeatMainStory}" Foreground="{DynamicResource TextBrush}"  
@@ -2632,7 +2630,7 @@
 																			<Label Content="{PluginSettings Plugin=HowLongToBeat, Path=MainStoryFormat}"   FontFamily="Corbel"  
 																				FontSize="{DynamicResource FontSizeLarger}" VerticalAlignment="Center" Margin="10,6,0,0"/>
 																			
-																			<Label Content="" FontFamily="{StaticResource FontIcoFont}" 
+																			<Label Content="îºª" FontFamily="{StaticResource FontIcoFont}" 
 																				Foreground="{PluginSettings Plugin=HowLongToBeat, Path=ColorSecond}" 
 																				FontSize="{DynamicResource FontSizeLarger}" Margin="40,0,24,0"/>
 																			<Label Content="{DynamicResource LOCHowLongToBeatMainExtra}" Foreground="{DynamicResource TextBrush}"   
@@ -2640,7 +2638,7 @@
 																			<Label Content="{PluginSettings Plugin=HowLongToBeat, Path=MainExtraFormat}"   FontFamily="Corbel"
 																				FontSize="{DynamicResource FontSizeLarger}" VerticalAlignment="Center" Margin="10,6,0,0"/>
 
-																			<Label Content="" FontFamily="{StaticResource FontIcoFont}" 
+																			<Label Content="î«Ž" FontFamily="{StaticResource FontIcoFont}" 
 																				Foreground="{PluginSettings Plugin=HowLongToBeat, Path=ColorThird}" 
 																				FontSize="{DynamicResource FontSizeLarger}" Margin="40,0,24,0"/>										
 																			<Label Content="{DynamicResource LOCHowLongToBeatCompletionist}" Foreground="{DynamicResource TextBrush}"   
@@ -2648,7 +2646,7 @@
 																			<Label Content="{PluginSettings Plugin=HowLongToBeat, Path=CompletionistFormat}"   FontFamily="Corbel"
 																				FontSize="{DynamicResource FontSizeLarger}" VerticalAlignment="Center" Margin="10,6,0,0"/>
 
-																			<Label Content="" FontFamily="{StaticResource FontIcoFont}"
+																			<Label Content="î´…" FontFamily="{StaticResource FontIcoFont}"
 																				Foreground="{PluginSettings Plugin=HowLongToBeat, Path=ColorFirstMulti}" 
 																				FontSize="{DynamicResource FontSizeLarger}" Margin="40,0,24,0"/>
 																			<Label Content="{DynamicResource LOCHowLongToBeatSolo}" Foreground="{DynamicResource TextBrush}" 
@@ -2656,7 +2654,7 @@
 																			<Label Content="{PluginSettings Plugin=HowLongToBeat, Path=SoloFormat}" 
 																				FontSize="{DynamicResource FontSizeLarger}" VerticalAlignment="Center" Margin="10,6,0,0"/>
 
-																			<Label Content="" FontFamily="{StaticResource FontIcoFont}"
+																			<Label Content="î´Œ" FontFamily="{StaticResource FontIcoFont}"
 																				Foreground="{PluginSettings Plugin=HowLongToBeat, Path=ColorSecondMulti}" 
 																				FontSize="{DynamicResource FontSizeLarger}" Margin="40,0,24,0"/>
 																			<Label Content="{DynamicResource LOCHowLongToBeatCoOp}" Foreground="{DynamicResource TextBrush}"  
@@ -2664,7 +2662,7 @@
 																			<Label Content="{PluginSettings Plugin=HowLongToBeat, Path=CoOpFormat}"   FontFamily="Corbel"  
 																				FontSize="{DynamicResource FontSizeLarger}" VerticalAlignment="Center" Margin="10,6,0,0"/>
 
-																			<Label Content="" FontFamily="{StaticResource FontIcoFont}"
+																			<Label Content="î´‰" FontFamily="{StaticResource FontIcoFont}"
 																				Foreground="{PluginSettings Plugin=HowLongToBeat, Path=ColorThirdMulti}" 
 																				FontSize="{DynamicResource FontSizeLarger}" Margin="40,0,24,0"/>
 																			<Label Content="{DynamicResource LOCHowLongToBeatVs}" Foreground="{DynamicResource TextBrush}"   
@@ -2676,7 +2674,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Margin="0,0,4,0" Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Margin="0,0,4,0" Content="î»«" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCReview_Viewer_ReviewsLabel}"  Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}"/>
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2698,7 +2696,7 @@
 																	<TabItem>
 																		<TabItem.Header>
 																			<StackPanel Orientation="Horizontal">																			
-																				<Label Content="" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<Label Content="î¾§" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
 																				<TextBlock Text="{DynamicResource LOCGameViewNVLatestNewsExpanderItem}" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
 																			</StackPanel>
 																		</TabItem.Header>																		
@@ -2716,7 +2714,55 @@
 																			</Style>
 																		</TabItem.Style>
 																		<ContentControl x:Name="NewsViewer_NewsViewerControl" Margin="0,15,0,0" />
-																	</TabItem>	
+																	</TabItem>
+																	<TabItem>
+																		<TabItem.Header>
+																			<StackPanel Orientation="Horizontal">
+																				<Label Content="&#xef7e;" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<TextBlock Text="NiteSteam" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
+																			</StackPanel>
+																		</TabItem.Header>
+																		<TabItem.Style>
+																			<Style TargetType="{x:Type TabItem}" BasedOn="{StaticResource {x:Type TabItem}}">
+																				<Setter Property="Visibility" Value="Visible" />
+																				<Style.Triggers>
+																					<DataTrigger Binding="{PluginSettings Plugin=NiteSteam, Path=HasData}" Value="False">
+																						<Setter Property="Visibility" Value="Collapsed" />
+																					</DataTrigger>
+																					<DataTrigger Binding="{PluginStatus Plugin=goover_NiteSteam_Plugin, Status=Installed}" Value="False">
+																						<Setter Property="Visibility" Value="Collapsed" />
+																					</DataTrigger>
+																				</Style.Triggers>
+																			</Style>
+																		</TabItem.Style>
+																		<ContentControl x:Name="NiteSteam_NiteSteamHubPanel" Margin="8,14,8,8" VerticalAlignment="Top" />
+																	</TabItem>
+																	<TabItem>
+																		<TabItem.Header>
+																			<StackPanel Orientation="Horizontal">
+																				<Label Content="&#xef0a;" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" />
+																				<TextBlock Text="DLC" Typography.Capitals="SmallCaps" Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0" />
+																			</StackPanel>
+																		</TabItem.Header>
+																		<TabItem.Style>
+																			<Style TargetType="{x:Type TabItem}" BasedOn="{StaticResource {x:Type TabItem}}">
+																				<Setter Property="Visibility" Value="Visible" />
+																				<Style.Triggers>
+																					<DataTrigger Binding="{PluginSettings Plugin=CheckDlc, Path=HasData}" Value="False">
+																						<Setter Property="Visibility" Value="Collapsed" />
+																					</DataTrigger>
+																					<MultiDataTrigger>
+																						<MultiDataTrigger.Conditions>
+																							<Condition Binding="{PluginStatus Plugin=playnite-checkdlc-plugin, Status=Installed}" Value="False" />
+																							<Condition Binding="{PluginStatus Plugin=goover_CheckDLCNG_Plugin, Status=Installed}" Value="False" />
+																						</MultiDataTrigger.Conditions>
+																						<Setter Property="Visibility" Value="Collapsed" />
+																					</MultiDataTrigger>
+																				</Style.Triggers>
+																			</Style>
+																		</TabItem.Style>
+																		<ContentControl x:Name="CheckDlc_PluginListDlcAll" Margin="8,14,8,8" VerticalAlignment="Top" />
+																	</TabItem>
 																</TabControl>
 																<Grid>
 																	<Grid.Style>
@@ -2802,7 +2848,7 @@
 																<ColumnDefinition Width="*" />
 															</Grid.ColumnDefinitions>
 														
-															<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
+															<Label Grid.Column="0" Content="î· " FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{DynamicResource LOCGameDetails}" 
 																Typography.Capitals="AllSmallCaps"
@@ -2960,7 +3006,7 @@
 
 															<Label Name="PART_ElemCategories">
 																<StackPanel Orientation="Horizontal">
-																	<TextBlock Text="" Style="{DynamicResource Icon}" />
+																	<TextBlock Text="î¾¢" Style="{DynamicResource Icon}" />
 																	<TextBlock Text="{DynamicResource LOCGameCategoriesTitle}" />
 																</StackPanel>
 															</Label>
@@ -2968,7 +3014,7 @@
 
 															<Label Name="PART_ElemFeatures">
 																<StackPanel Orientation="Horizontal">
-																	<TextBlock Text="" Style="{DynamicResource Icon}" />
+																	<TextBlock Text="î»€" Style="{DynamicResource Icon}" />
 																	<TextBlock Text="{DynamicResource LOCFeaturesLabel}" />
 																</StackPanel>
 															</Label>
@@ -3103,7 +3149,7 @@
 																<ColumnDefinition Width="*" />
 															</Grid.ColumnDefinitions>
 														
-															<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
+															<Label Grid.Column="0" Content="î¯³" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{DynamicResource LOCNotesLabel}" 
 																Typography.Capitals="AllSmallCaps"
@@ -3129,7 +3175,7 @@
 																<ColumnDefinition Width="*" />
 															</Grid.ColumnDefinitions>
 														
-															<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
+															<Label Grid.Column="0" Content="î«¨" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{DynamicResource LOCGameViewPlayNotesTitle}" 
 																Typography.Capitals="AllSmallCaps"
@@ -3150,7 +3196,7 @@
 																<ColumnDefinition Width="*" />
 															</Grid.ColumnDefinitions>
 														
-															<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
+															<Label Grid.Column="0" Content="ï€¬" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{DynamicResource LOCGameViewWebViewTitle}" 
 																Typography.Capitals="AllSmallCaps"
@@ -3187,7 +3233,7 @@
 																<ColumnDefinition Width="36"/>
 																<ColumnDefinition Width="*" />
 															</Grid.ColumnDefinitions>
-															<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
+															<Label Grid.Column="0" Content="î«" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{DynamicResource LOCGameRelations_RelatedGamesLabel}" 
 																Typography.Capitals="AllSmallCaps"
@@ -3262,7 +3308,7 @@
 																<ColumnDefinition Width="*" />
 															</Grid.ColumnDefinitions>
 														
-															<Label Grid.Column="0" Content="" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
+															<Label Grid.Column="0" Content="î«¥" FontFamily="{StaticResource FontIcoFont}" FontSize="21" Margin="0,4,0,0"
 																VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource GlyphBrush}"/>
 															<TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{DynamicResource LOCGameDescriptionTitle}" 
 																Typography.Capitals="AllSmallCaps"
