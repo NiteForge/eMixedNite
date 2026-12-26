@@ -2166,17 +2166,11 @@
 															</StackPanel.Style>
 															<Label Content="&#xef07;" FontFamily="{StaticResource FontIcoFont}" Foreground="{DynamicResource GlyphBrush}" Margin="0,0,4,0" />
 															<TextBlock Text="{DynamicResource LOCGameViewPAExpanderHeader}" Foreground="{DynamicResource TextBrushAlt}" />
-															<Label Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0">
-																<Label.Content>
-																	<Binding Path="UnlockedCount" Source="{PluginSettings Plugin=PlayniteAchievements, SettingsRoot=Settings}" />
-																</Label.Content>
-															</Label>
+															<Label Foreground="{DynamicResource TextBrushAlt}" Margin="4,0,0,0"
+																Content="{PluginSettings Plugin=PlayniteAchievements, Path=UnlockedCount, FallbackValue=0}" />
 															<TextBlock Text="/" Foreground="{DynamicResource TextBrushAlt}" />
-															<Label Foreground="{DynamicResource TextBrushAlt}">
-																<Label.Content>
-																	<Binding Path="AchievementCount" Source="{PluginSettings Plugin=PlayniteAchievements, SettingsRoot=Settings}" />
-																</Label.Content>
-															</Label>
+															<Label Foreground="{DynamicResource TextBrushAlt}"
+																Content="{PluginSettings Plugin=PlayniteAchievements, Path=AchievementCount, FallbackValue=0}" />
 														</StackPanel>
 														<StackPanel Orientation="Horizontal" Margin="0,0,12,0" Name="GameActivityHeader">
 															<StackPanel.Style>
